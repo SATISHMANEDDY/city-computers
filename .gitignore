@@ -30,3 +30,21 @@ __pycache__/
 
 # Local project backups
 CityComputers-Backup-*/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js generated files
+node_modules/
+.next/
+out/
+
+# Local Git archives
+*.bundle
+
+# Test coverage
+.coverage
+htmlcov/
+coverage/
