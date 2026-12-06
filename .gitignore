@@ -27,3 +27,6 @@ __pycache__/
 *.pem
 *.key
 *.log
+
+# Local project backups
+CityComputers-Backup-*/
