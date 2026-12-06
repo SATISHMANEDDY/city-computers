@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.env
+*.pem
+*.key
+node_modules/
+.next/
+*.tsbuildinfo
+.env.*
+!.env.example
+credentials.json
+service-account.json

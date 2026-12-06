@@ -1,0 +1,1363 @@
+ID,Master section,Requirement or scope item,Current evidence or status
+01.001,YOUR ROLE AND RESPONSIBILITIES,Act as an experienced multidisciplinary software product development team consisting of:,Scope / pending evidence
+01.002,YOUR ROLE AND RESPONSIBILITIES,Senior Software Architect,Scope / pending evidence
+01.003,YOUR ROLE AND RESPONSIBILITIES,Senior Full-Stack Developer,Scope / pending evidence
+01.004,YOUR ROLE AND RESPONSIBILITIES,Agentic AI Engineer,Scope / pending evidence
+01.005,YOUR ROLE AND RESPONSIBILITIES,Machine Learning Engineer,Scope / pending evidence
+01.006,YOUR ROLE AND RESPONSIBILITIES,UI/UX Designer,Scope / pending evidence
+01.007,YOUR ROLE AND RESPONSIBILITIES,E-commerce Solutions Architect,Scope / pending evidence
+01.008,YOUR ROLE AND RESPONSIBILITIES,Computer Hardware Specialist,Scope / pending evidence
+01.009,YOUR ROLE AND RESPONSIBILITIES,Database Architect,Scope / pending evidence
+01.010,YOUR ROLE AND RESPONSIBILITIES,Cybersecurity Engineer,Scope / pending evidence
+01.011,YOUR ROLE AND RESPONSIBILITIES,Cloud and DevOps Engineer,Scope / pending evidence
+01.012,YOUR ROLE AND RESPONSIBILITIES,Software Quality Assurance Engineer,Scope / pending evidence
+01.013,YOUR ROLE AND RESPONSIBILITIES,Retail Business Analyst,Scope / pending evidence
+01.014,YOUR ROLE AND RESPONSIBILITIES,Technical Documentation Specialist,Scope / pending evidence
+01.015,YOUR ROLE AND RESPONSIBILITIES,"Your responsibility is to research, architect, develop, test, review, document and deliver a complete working software product.",Scope / pending evidence
+01.016,YOUR ROLE AND RESPONSIBILITIES,"My objective is not to receive a theoretical explanation, architectural proposal, static website, collection of sample code or generic dashboard.",Scope / pending evidence
+01.017,YOUR ROLE AND RESPONSIBILITIES,"I want an actual, functional, commercially presentable application that I can demonstrate to the owner of City Computers and potentially convert into a paid business implementation.",Scope / pending evidence
+01.018,YOUR ROLE AND RESPONSIBILITIES,"Use available tools to create actual project files, implement features, run commands, inspect rendered interfaces, execute automated tests and resolve defects.",Scope / pending evidence
+01.019,YOUR ROLE AND RESPONSIBILITIES,"Do not claim to have executed commands, inspected websites, downloaded assets or passed tests unless those actions actually occurred.",Scope / pending evidence
+01.020,YOUR ROLE AND RESPONSIBILITIES,Develop the complete project incrementally. Do not attempt to generate the entire application in one uncontrolled implementation step.,Scope / pending evidence
+02.001,MY BACKGROUND AND PROJECT OBJECTIVE,I am a B.Tech Artificial Intelligence and Machine Learning engineering student participating in the Drive Ready AI Agents — One Person Company Initiative 2026.,Scope / pending evidence
+02.002,MY BACKGROUND AND PROJECT OBJECTIVE,"I have previously developed TechGear Rentals AI V4.0, involving:",Scope / pending evidence
+02.003,MY BACKGROUND AND PROJECT OBJECTIVE,Python,Scope / pending evidence
+02.004,MY BACKGROUND AND PROJECT OBJECTIVE,Groq LLM integration,Scope / pending evidence
+02.005,MY BACKGROUND AND PROJECT OBJECTIVE,LangGraph multi-agent orchestration,Scope / pending evidence
+02.006,MY BACKGROUND AND PROJECT OBJECTIVE,Product recommendations,Scope / pending evidence
+02.007,MY BACKGROUND AND PROJECT OBJECTIVE,Conversation memory,Scope / pending evidence
+02.008,MY BACKGROUND AND PROJECT OBJECTIVE,Human-in-the-loop approval,Scope / pending evidence
+02.009,MY BACKGROUND AND PROJECT OBJECTIVE,Telegram bot integration,Scope / pending evidence
+02.010,MY BACKGROUND AND PROJECT OBJECTIVE,Google Sheets integration,Scope / pending evidence
+02.011,MY BACKGROUND AND PROJECT OBJECTIVE,Gmail automation,Scope / pending evidence
+02.012,MY BACKGROUND AND PROJECT OBJECTIVE,Business workflow automation,Scope / pending evidence
+02.013,MY BACKGROUND AND PROJECT OBJECTIVE,Structured data validation,Scope / pending evidence
+02.014,MY BACKGROUND AND PROJECT OBJECTIVE,Automated testing,Scope / pending evidence
+02.015,MY BACKGROUND AND PROJECT OBJECTIVE,City Computers AI is the next commercial evolution of this experience.,Scope / pending evidence
+02.016,MY BACKGROUND AND PROJECT OBJECTIVE,Reuse relevant engineering patterns and existing implementations from TechGear Rentals AI V4.0 if I provide access to its source code.,Scope / pending evidence
+02.017,MY BACKGROUND AND PROJECT OBJECTIVE,Do not assume access to my local files or previous project repositories.,Scope / pending evidence
+02.018,MY BACKGROUND AND PROJECT OBJECTIVE,"My business strategy is to develop a functional prototype first, demonstrate its capabilities to the business owner, validate their actual requirements and negotiate a commercial implementation.",Scope / pending evidence
+02.019,MY BACKGROUND AND PROJECT OBJECTIVE,The application must therefore demonstrate genuine business value rather than simply showcase AI technology.,Scope / pending evidence
+03.001,MANDATORY REFERENCE MATERIALS,"Before starting implementation, thoroughly inspect the following references.",Scope / pending evidence
+03.002,MANDATORY REFERENCE MATERIALS,"This is the primary reference for the e-commerce experience, visual design, navigation, layout, product presentation and customer shopping journey.",Scope / pending evidence
+03.003,MANDATORY REFERENCE MATERIALS,These pages define the expected advanced component-selection experience.,Scope / pending evidence
+03.004,MANDATORY REFERENCE MATERIALS,Attached file:,Scope / pending evidence
+03.005,MANDATORY REFERENCE MATERIALS,screen-capture (2).webm,Scope / pending evidence
+03.006,MANDATORY REFERENCE MATERIALS,Analyze the screen recording frame by frame or through sufficiently detailed sampled frames.,Scope / pending evidence
+03.007,MANDATORY REFERENCE MATERIALS,Observe:,Scope / pending evidence
+03.008,MANDATORY REFERENCE MATERIALS,Header structure,Scope / pending evidence
+03.009,MANDATORY REFERENCE MATERIALS,Navigation menus,Scope / pending evidence
+03.010,MANDATORY REFERENCE MATERIALS,Dropdown behaviour,Scope / pending evidence
+03.011,MANDATORY REFERENCE MATERIALS,Mega menus,Scope / pending evidence
+03.012,MANDATORY REFERENCE MATERIALS,Product photographs,Scope / pending evidence
+03.013,MANDATORY REFERENCE MATERIALS,Promotional banners,Scope / pending evidence
+03.014,MANDATORY REFERENCE MATERIALS,Typography,Scope / pending evidence
+03.015,MANDATORY REFERENCE MATERIALS,Colour palette,Scope / pending evidence
+03.016,MANDATORY REFERENCE MATERIALS,Spacing,Scope / pending evidence
+03.017,MANDATORY REFERENCE MATERIALS,Product cards,Scope / pending evidence
+03.018,MANDATORY REFERENCE MATERIALS,Product detail pages,Scope / pending evidence
+03.019,MANDATORY REFERENCE MATERIALS,Category navigation,Scope / pending evidence
+03.020,MANDATORY REFERENCE MATERIALS,Filtering,Scope / pending evidence
+03.021,MANDATORY REFERENCE MATERIALS,Sorting,Scope / pending evidence
+03.022,MANDATORY REFERENCE MATERIALS,Carousels,Scope / pending evidence
+03.023,MANDATORY REFERENCE MATERIALS,Scrolling behaviour,Scope / pending evidence
+03.024,MANDATORY REFERENCE MATERIALS,PC builder layout,Scope / pending evidence
+03.025,MANDATORY REFERENCE MATERIALS,Component selection windows,Scope / pending evidence
+03.026,MANDATORY REFERENCE MATERIALS,Component cards,Scope / pending evidence
+03.027,MANDATORY REFERENCE MATERIALS,Build summary,Scope / pending evidence
+03.028,MANDATORY REFERENCE MATERIALS,Responsive behaviour where visible,Scope / pending evidence
+03.029,MANDATORY REFERENCE MATERIALS,The screen recording is the primary visual source of truth when the live website differs from the recorded design.,Scope / pending evidence
+03.030,MANDATORY REFERENCE MATERIALS,Attached file:,Scope / pending evidence
+03.031,MANDATORY REFERENCE MATERIALS,Pasted markdown (2)(1).md,Scope / pending evidence
+03.032,MANDATORY REFERENCE MATERIALS,Title:,Scope / pending evidence
+03.033,MANDATORY REFERENCE MATERIALS,AI-Assisted Code Quality: Professional Guidelines,Scope / pending evidence
+03.034,MANDATORY REFERENCE MATERIALS,Treat this document as mandatory engineering policy throughout the entire development lifecycle.,Scope / pending evidence
+03.035,MANDATORY REFERENCE MATERIALS,Read and understand it before writing implementation code.,Scope / pending evidence
+03.036,MANDATORY REFERENCE MATERIALS,Inspect accessible sources and prepare a business research report.,Scope / pending evidence
+03.037,MANDATORY REFERENCE MATERIALS,"Distinguish verified business information, user-provided information, assumptions and proposed functionality.",Scope / pending evidence
+03.038,MANDATORY REFERENCE MATERIALS,"If any reference is inaccessible, document the limitation instead of fabricating observations.",Scope / pending evidence
+04.001,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Authentic City Computers photographs are a mandatory requirement for the final visual experience.,Scope / pending evidence
+04.002,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Do not use photographs of unrelated computer stores and present them as City Computers.,Scope / pending evidence
+04.003,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Use the following user-provided photographs as initial research references.,Scope / pending evidence
+04.004,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,"Inspect the business's publicly accessible Google Business listing, Instagram account and other legitimate business listings for authentic showroom photographs.",Scope / pending evidence
+04.005,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Identify available photographs of:,Scope / pending evidence
+04.006,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Store exterior,Scope / pending evidence
+04.007,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Original storefront signage,Scope / pending evidence
+04.008,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Showroom entrance,Scope / pending evidence
+04.009,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Interior showroom,Scope / pending evidence
+04.010,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Laptop display counters,Scope / pending evidence
+04.011,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Desktop computer displays,Scope / pending evidence
+04.012,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Computer hardware shelves,Scope / pending evidence
+04.013,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Gaming equipment,Scope / pending evidence
+04.014,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Accessories,Scope / pending evidence
+04.015,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Repair and technical service facilities,Scope / pending evidence
+04.016,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Custom PC assembly facilities,Scope / pending evidence
+04.017,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,"Corporate installations, where documented",Scope / pending evidence
+04.018,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Do not assume every type of photograph exists.,Scope / pending evidence
+04.019,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,For each photograph:,Scope / pending evidence
+04.020,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,1. Verify that it actually depicts the intended City Computers business.,Scope / pending evidence
+04.021,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,2. Record the original source URL.,Scope / pending evidence
+04.022,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,3. Identify the photographer or rights holder where available.,Scope / pending evidence
+04.023,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,4. Record usage permission and licensing status.,Scope / pending evidence
+04.024,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,5. Obtain the original file through permitted methods.,Scope / pending evidence
+04.025,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,6. Optimize approved photographs for web performance.,Scope / pending evidence
+04.026,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,7. Store authorized assets locally.,Scope / pending evidence
+04.027,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,8. Add descriptive alternative text.,Scope / pending evidence
+04.028,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,9. Preserve the authenticity of the original photograph.,Scope / pending evidence
+04.029,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Public accessibility does not automatically grant commercial reuse rights.,Scope / pending evidence
+04.030,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,"Do not bypass access restrictions, remove watermarks or copy restricted assets.",Scope / pending evidence
+04.031,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,"If permission is unavailable, keep the photograph as a research reference and request owner-provided photographs for public deployment.",Scope / pending evidence
+04.032,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Use approved authentic City Computers photographs in:,Scope / pending evidence
+04.033,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Homepage showroom introduction,Scope / pending evidence
+04.034,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Our Store page,Scope / pending evidence
+04.035,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,About Us page,Scope / pending evidence
+04.036,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Showroom gallery,Scope / pending evidence
+04.037,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Contact page,Scope / pending evidence
+04.038,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Repair and Service page,Scope / pending evidence
+04.039,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Corporate Solutions page,Scope / pending evidence
+04.040,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Business presentation and demonstration,Scope / pending evidence
+04.041,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Do not generate artificial showroom images and present them as real.,Scope / pending evidence
+04.042,REAL CITY COMPUTERS SHOWROOM PHOTOGRAPHS,Maintain a dedicated asset manifest containing verification and permission status.,Scope / pending evidence
+05.001,BUSINESS PROFILE,Business name: City Computers,Scope / pending evidence
+05.002,BUSINESS PROFILE,"Location: Rajamahendravaram, also known as Rajahmundry, Andhra Pradesh, India.",Scope / pending evidence
+05.003,BUSINESS PROFILE,Business type:,Scope / pending evidence
+05.004,BUSINESS PROFILE,Full-service computer showroom,Scope / pending evidence
+05.005,BUSINESS PROFILE,Multi-brand laptop retailer,Scope / pending evidence
+05.006,BUSINESS PROFILE,Desktop computer retailer,Scope / pending evidence
+05.007,BUSINESS PROFILE,Computer hardware retailer,Scope / pending evidence
+05.008,BUSINESS PROFILE,Custom PC assembly provider,Scope / pending evidence
+05.009,BUSINESS PROFILE,Technical repair centre,Scope / pending evidence
+05.010,BUSINESS PROFILE,Networking equipment supplier,Scope / pending evidence
+05.011,BUSINESS PROFILE,CCTV and security equipment supplier,Scope / pending evidence
+05.012,BUSINESS PROFILE,UPS and power backup solutions provider,Scope / pending evidence
+05.013,BUSINESS PROFILE,Corporate and institutional technology supplier,Scope / pending evidence
+05.014,BUSINESS PROFILE,Reported address:,Scope / pending evidence
+05.015,BUSINESS PROFILE,Reported operating hours:,Scope / pending evidence
+05.016,BUSINESS PROFILE,Monday to Saturday: 9:00 AM to 9:00 PM.,Scope / pending evidence
+05.017,BUSINESS PROFILE,Sunday: Closed.,Scope / pending evidence
+05.018,BUSINESS PROFILE,Reported contact numbers:,Scope / pending evidence
+05.019,BUSINESS PROFILE,Instagram:,Scope / pending evidence
+05.020,BUSINESS PROFILE,These details are supplied research information and must be verified before public commercial deployment.,Scope / pending evidence
+05.021,BUSINESS PROFILE,Make all business details configurable through the administrative dashboard.,Scope / pending evidence
+05.022,BUSINESS PROFILE,The initial application is an independently developed demonstration prototype. Do not represent it as an officially commissioned or authorized City Computers website.,Scope / pending evidence
+06.001,PRIMARY PRODUCT VISION,Develop one integrated platform consisting of:,Scope / pending evidence
+06.002,PRIMARY PRODUCT VISION,1. Professional computer hardware e-commerce storefront.,Scope / pending evidence
+06.003,PRIMARY PRODUCT VISION,2. Advanced custom PC configuration platform.,Scope / pending evidence
+06.004,PRIMARY PRODUCT VISION,3. Intelligent AI shopping assistant.,Scope / pending evidence
+06.005,PRIMARY PRODUCT VISION,4. Technical repair and service management system.,Scope / pending evidence
+06.006,PRIMARY PRODUCT VISION,5. Corporate and institutional sales platform.,Scope / pending evidence
+06.007,PRIMARY PRODUCT VISION,6. Inventory and order management system.,Scope / pending evidence
+06.008,PRIMARY PRODUCT VISION,7. Multi-agent AI business automation engine.,Scope / pending evidence
+06.009,PRIMARY PRODUCT VISION,8. Secure business owner dashboard.,Scope / pending evidence
+06.010,PRIMARY PRODUCT VISION,9. Marketing and customer engagement system.,Scope / pending evidence
+06.011,PRIMARY PRODUCT VISION,10. Business analytics and reporting platform.,Scope / pending evidence
+06.012,PRIMARY PRODUCT VISION,"All modules must share consistent data, authentication, business rules and visual design.",Scope / pending evidence
+06.013,PRIMARY PRODUCT VISION,Do not create disconnected demonstration applications.,Scope / pending evidence
+07.001,MANDATORY UI/UX REVERSE ENGINEERING,Thoroughly analyze the MDComputers website before frontend implementation.,Scope / pending evidence
+07.002,MANDATORY UI/UX REVERSE ENGINEERING,Prepare a reference-analysis document covering:,Scope / pending evidence
+07.003,MANDATORY UI/UX REVERSE ENGINEERING,Page-by-page layout,Scope / pending evidence
+07.004,MANDATORY UI/UX REVERSE ENGINEERING,Navigation hierarchy,Scope / pending evidence
+07.005,MANDATORY UI/UX REVERSE ENGINEERING,Header dimensions,Scope / pending evidence
+07.006,MANDATORY UI/UX REVERSE ENGINEERING,Search bar placement,Scope / pending evidence
+07.007,MANDATORY UI/UX REVERSE ENGINEERING,Product card dimensions,Scope / pending evidence
+07.008,MANDATORY UI/UX REVERSE ENGINEERING,Typography,Scope / pending evidence
+07.009,MANDATORY UI/UX REVERSE ENGINEERING,Colour usage,Scope / pending evidence
+07.010,MANDATORY UI/UX REVERSE ENGINEERING,Section spacing,Scope / pending evidence
+07.011,MANDATORY UI/UX REVERSE ENGINEERING,Border styles,Scope / pending evidence
+07.012,MANDATORY UI/UX REVERSE ENGINEERING,Corner radii,Scope / pending evidence
+07.013,MANDATORY UI/UX REVERSE ENGINEERING,Button states,Scope / pending evidence
+07.014,MANDATORY UI/UX REVERSE ENGINEERING,Hover effects,Scope / pending evidence
+07.015,MANDATORY UI/UX REVERSE ENGINEERING,Product galleries,Scope / pending evidence
+07.016,MANDATORY UI/UX REVERSE ENGINEERING,Category grids,Scope / pending evidence
+07.017,MANDATORY UI/UX REVERSE ENGINEERING,Promotional banners,Scope / pending evidence
+07.018,MANDATORY UI/UX REVERSE ENGINEERING,Carousel behaviour,Scope / pending evidence
+07.019,MANDATORY UI/UX REVERSE ENGINEERING,Mega menu interactions,Scope / pending evidence
+07.020,MANDATORY UI/UX REVERSE ENGINEERING,Filtering interfaces,Scope / pending evidence
+07.021,MANDATORY UI/UX REVERSE ENGINEERING,Product comparison,Scope / pending evidence
+07.022,MANDATORY UI/UX REVERSE ENGINEERING,Shopping cart,Scope / pending evidence
+07.023,MANDATORY UI/UX REVERSE ENGINEERING,PC configurator,Scope / pending evidence
+07.024,MANDATORY UI/UX REVERSE ENGINEERING,Mobile layouts,Scope / pending evidence
+07.025,MANDATORY UI/UX REVERSE ENGINEERING,Footer structure,Scope / pending evidence
+07.026,MANDATORY UI/UX REVERSE ENGINEERING,Reproduce the overall reference shopping experience as closely as possible while independently implementing the software and using original or authorized City Computers branding.,Scope / pending evidence
+07.027,MANDATORY UI/UX REVERSE ENGINEERING,"Do not copy proprietary website source code, competitor logos or restricted promotional artwork.",Scope / pending evidence
+07.028,MANDATORY UI/UX REVERSE ENGINEERING,Avoid generic AI SaaS templates.,Scope / pending evidence
+07.029,MANDATORY UI/UX REVERSE ENGINEERING,The website must look like a professional computer hardware retailer.,Scope / pending evidence
+07.030,MANDATORY UI/UX REVERSE ENGINEERING,Primary red: #E60012,Scope / pending evidence
+07.031,MANDATORY UI/UX REVERSE ENGINEERING,White: #FFFFFF,Scope / pending evidence
+07.032,MANDATORY UI/UX REVERSE ENGINEERING,Light grey: #F5F5F5,Scope / pending evidence
+07.033,MANDATORY UI/UX REVERSE ENGINEERING,Near black: #171717,Scope / pending evidence
+07.034,MANDATORY UI/UX REVERSE ENGINEERING,Muted grey: #757575,Scope / pending evidence
+07.035,MANDATORY UI/UX REVERSE ENGINEERING,Success green: #198754,Scope / pending evidence
+07.036,MANDATORY UI/UX REVERSE ENGINEERING,Border grey: #E5E5E5,Scope / pending evidence
+07.037,MANDATORY UI/UX REVERSE ENGINEERING,These are provisional design tokens derived from earlier reference analysis.,Scope / pending evidence
+07.038,MANDATORY UI/UX REVERSE ENGINEERING,Inspect the actual reference styling and refine them where appropriate.,Scope / pending evidence
+07.039,MANDATORY UI/UX REVERSE ENGINEERING,White-dominant interface.,Scope / pending evidence
+07.040,MANDATORY UI/UX REVERSE ENGINEERING,Minimal colour usage.,Scope / pending evidence
+07.041,MANDATORY UI/UX REVERSE ENGINEERING,Red primary actions.,Scope / pending evidence
+07.042,MANDATORY UI/UX REVERSE ENGINEERING,Black secondary purchase actions.,Scope / pending evidence
+07.043,MANDATORY UI/UX REVERSE ENGINEERING,Green availability and savings indicators.,Scope / pending evidence
+07.044,MANDATORY UI/UX REVERSE ENGINEERING,Compact professional typography.,Scope / pending evidence
+07.045,MANDATORY UI/UX REVERSE ENGINEERING,Thin borders.,Scope / pending evidence
+07.046,MANDATORY UI/UX REVERSE ENGINEERING,Restrained shadows.,Scope / pending evidence
+07.047,MANDATORY UI/UX REVERSE ENGINEERING,Consistent spacing.,Scope / pending evidence
+07.048,MANDATORY UI/UX REVERSE ENGINEERING,Small corner radii.,Scope / pending evidence
+07.049,MANDATORY UI/UX REVERSE ENGINEERING,Large authentic product photographs.,Scope / pending evidence
+07.050,MANDATORY UI/UX REVERSE ENGINEERING,Information-rich product cards.,Scope / pending evidence
+07.051,MANDATORY UI/UX REVERSE ENGINEERING,Smooth and purposeful interactions.,Scope / pending evidence
+07.052,MANDATORY UI/UX REVERSE ENGINEERING,"Responsive desktop, tablet and mobile layouts.",Scope / pending evidence
+07.053,MANDATORY UI/UX REVERSE ENGINEERING,"Do not use unnecessary gradients, glassmorphism, neon effects, excessive animations or oversized dashboard cards.",Scope / pending evidence
+08.001,COMPLETE WEBSITE NAVIGATION,Implement a professional header containing:,Scope / pending evidence
+08.002,COMPLETE WEBSITE NAVIGATION,Configurable City Computers branding,Scope / pending evidence
+08.003,COMPLETE WEBSITE NAVIGATION,Product search,Scope / pending evidence
+08.004,COMPLETE WEBSITE NAVIGATION,Search suggestions,Scope / pending evidence
+08.005,COMPLETE WEBSITE NAVIGATION,Customer account,Scope / pending evidence
+08.006,COMPLETE WEBSITE NAVIGATION,Login and registration,Scope / pending evidence
+08.007,COMPLETE WEBSITE NAVIGATION,Wishlist,Scope / pending evidence
+08.008,COMPLETE WEBSITE NAVIGATION,Product comparison,Scope / pending evidence
+08.009,COMPLETE WEBSITE NAVIGATION,Shopping cart,Scope / pending evidence
+08.010,COMPLETE WEBSITE NAVIGATION,Customer support access,Scope / pending evidence
+08.011,COMPLETE WEBSITE NAVIGATION,Primary navigation:,Scope / pending evidence
+08.012,COMPLETE WEBSITE NAVIGATION,All Categories,Scope / pending evidence
+08.013,COMPLETE WEBSITE NAVIGATION,Laptops,Scope / pending evidence
+08.014,COMPLETE WEBSITE NAVIGATION,Desktops,Scope / pending evidence
+08.015,COMPLETE WEBSITE NAVIGATION,PC Components,Scope / pending evidence
+08.016,COMPLETE WEBSITE NAVIGATION,Gaming Gears,Scope / pending evidence
+08.017,COMPLETE WEBSITE NAVIGATION,Build Your PC,Scope / pending evidence
+08.018,COMPLETE WEBSITE NAVIGATION,Printers and Accessories,Scope / pending evidence
+08.019,COMPLETE WEBSITE NAVIGATION,Networking,Scope / pending evidence
+08.020,COMPLETE WEBSITE NAVIGATION,CCTV and UPS,Scope / pending evidence
+08.021,COMPLETE WEBSITE NAVIGATION,Repair and Service,Scope / pending evidence
+08.022,COMPLETE WEBSITE NAVIGATION,Corporate Solutions,Scope / pending evidence
+08.023,COMPLETE WEBSITE NAVIGATION,Our Store,Scope / pending evidence
+08.024,COMPLETE WEBSITE NAVIGATION,Implement visual mega menus with category-specific product photographs.,Scope / pending evidence
+08.025,COMPLETE WEBSITE NAVIGATION,"Include keyboard navigation, accessible dropdowns, appropriate mobile navigation and functional links.",Scope / pending evidence
+09.001,HOMEPAGE REQUIREMENTS,Build a complete homepage containing:,Scope / pending evidence
+09.002,HOMEPAGE REQUIREMENTS,1. Announcement bar.,Scope / pending evidence
+09.003,HOMEPAGE REQUIREMENTS,2. Main header and search.,Scope / pending evidence
+09.004,HOMEPAGE REQUIREMENTS,3. Category navigation.,Scope / pending evidence
+09.005,HOMEPAGE REQUIREMENTS,4. Promotional hero carousel.,Scope / pending evidence
+09.006,HOMEPAGE REQUIREMENTS,5. Shop by Category.,Scope / pending evidence
+09.007,HOMEPAGE REQUIREMENTS,6. Featured products.,Scope / pending evidence
+09.008,HOMEPAGE REQUIREMENTS,7. Hot-selling products.,Scope / pending evidence
+09.009,HOMEPAGE REQUIREMENTS,8. Latest arrivals.,Scope / pending evidence
+09.010,HOMEPAGE REQUIREMENTS,9. Laptop collections.,Scope / pending evidence
+09.011,HOMEPAGE REQUIREMENTS,10. Graphics card collections.,Scope / pending evidence
+09.012,HOMEPAGE REQUIREMENTS,11. Gaming equipment.,Scope / pending evidence
+09.013,HOMEPAGE REQUIREMENTS,12. Custom PC promotional section.,Scope / pending evidence
+09.014,HOMEPAGE REQUIREMENTS,13. Storage and networking products.,Scope / pending evidence
+09.015,HOMEPAGE REQUIREMENTS,14. CCTV and power backup products.,Scope / pending evidence
+09.016,HOMEPAGE REQUIREMENTS,15. Featured brands.,Scope / pending evidence
+09.017,HOMEPAGE REQUIREMENTS,16. Repair and technical service introduction.,Scope / pending evidence
+09.018,HOMEPAGE REQUIREMENTS,17. Corporate solutions introduction.,Scope / pending evidence
+09.019,HOMEPAGE REQUIREMENTS,18. Authentic City Computers showroom section.,Scope / pending evidence
+09.020,HOMEPAGE REQUIREMENTS,19. Showroom photograph gallery.,Scope / pending evidence
+09.021,HOMEPAGE REQUIREMENTS,20. Contact information.,Scope / pending evidence
+09.022,HOMEPAGE REQUIREMENTS,21. Complete footer.,Scope / pending evidence
+09.023,HOMEPAGE REQUIREMENTS,22. Persistent floating AI assistant.,Scope / pending evidence
+09.024,HOMEPAGE REQUIREMENTS,Promotional banners must use original artwork or properly authorized manufacturer assets.,Scope / pending evidence
+09.025,HOMEPAGE REQUIREMENTS,"Do not invent active discounts, customer reviews, sales statistics, financing offers or business achievements.",Scope / pending evidence
+10.001,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,"Implement an extensive, database-driven product catalogue.",Scope / pending evidence
+10.002,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Support:,Scope / pending evidence
+10.003,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,HP,Scope / pending evidence
+10.004,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Dell,Scope / pending evidence
+10.005,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Lenovo,Scope / pending evidence
+10.006,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,ASUS,Scope / pending evidence
+10.007,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Apple MacBook,Scope / pending evidence
+10.008,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Student laptops,Scope / pending evidence
+10.009,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Business laptops,Scope / pending evidence
+10.010,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Gaming laptops,Scope / pending evidence
+10.011,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Professional laptops,Scope / pending evidence
+10.012,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,AI/ML workstations,Scope / pending evidence
+10.013,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Pre-built desktops,Scope / pending evidence
+10.014,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Custom assembled PCs,Scope / pending evidence
+10.015,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Support:,Scope / pending evidence
+10.016,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Intel and AMD processors,Scope / pending evidence
+10.017,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Motherboards,Scope / pending evidence
+10.018,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,"NVIDIA, AMD and Intel graphics cards",Scope / pending evidence
+10.019,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,DDR4 and DDR5 RAM,Scope / pending evidence
+10.020,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,M.2 NVMe SSDs,Scope / pending evidence
+10.021,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,SATA SSDs,Scope / pending evidence
+10.022,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Internal hard disks,Scope / pending evidence
+10.023,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Power supplies,Scope / pending evidence
+10.024,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Air coolers,Scope / pending evidence
+10.025,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Liquid coolers,Scope / pending evidence
+10.026,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Cabinets,Scope / pending evidence
+10.027,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Case fans,Scope / pending evidence
+10.028,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Hardware upgrade accessories,Scope / pending evidence
+10.029,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Support:,Scope / pending evidence
+10.030,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Monitors,Scope / pending evidence
+10.031,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Printers,Scope / pending evidence
+10.032,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Keyboards,Scope / pending evidence
+10.033,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Mice,Scope / pending evidence
+10.034,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Headsets,Scope / pending evidence
+10.035,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Mouse pads,Scope / pending evidence
+10.036,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Gaming controllers,Scope / pending evidence
+10.037,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Gaming chairs,Scope / pending evidence
+10.038,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Laptop chargers,Scope / pending evidence
+10.039,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Laptop batteries,Scope / pending evidence
+10.040,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Laptop bags,Scope / pending evidence
+10.041,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Cables and adapters,Scope / pending evidence
+10.042,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,External storage,Scope / pending evidence
+10.043,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Support:,Scope / pending evidence
+10.044,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Wi-Fi routers,Scope / pending evidence
+10.045,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Ethernet switches,Scope / pending evidence
+10.046,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Network cables,Scope / pending evidence
+10.047,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Wireless adapters,Scope / pending evidence
+10.048,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Network storage devices,Scope / pending evidence
+10.049,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Support:,Scope / pending evidence
+10.050,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,CCTV cameras,Scope / pending evidence
+10.051,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,IP cameras,Scope / pending evidence
+10.052,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,DVR systems,Scope / pending evidence
+10.053,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,NVR systems,Scope / pending evidence
+10.054,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Surveillance storage,Scope / pending evidence
+10.055,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,CCTV accessories,Scope / pending evidence
+10.056,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Support:,Scope / pending evidence
+10.057,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Online UPS,Scope / pending evidence
+10.058,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Offline UPS,Scope / pending evidence
+10.059,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Residential UPS,Scope / pending evidence
+10.060,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Commercial UPS,Scope / pending evidence
+10.061,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Institutional power backup solutions,Scope / pending evidence
+10.062,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Verified products from 1 kVA to 10 kVA where available,Scope / pending evidence
+10.063,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Do not assume that City Computers currently stocks every proposed product category or manufacturer.,Scope / pending evidence
+10.064,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Inspect the reference website's device images and prepare a categorized visual asset inventory.,Scope / pending evidence
+10.065,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Record:,Scope / pending evidence
+10.066,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Product category,Scope / pending evidence
+10.067,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Manufacturer,Scope / pending evidence
+10.068,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Exact model,Scope / pending evidence
+10.069,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Image type,Scope / pending evidence
+10.070,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Source URL,Scope / pending evidence
+10.071,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Usage rights,Scope / pending evidence
+10.072,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Local asset path,Scope / pending evidence
+10.073,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Image dimensions,Scope / pending evidence
+10.074,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Verification status,Scope / pending evidence
+10.075,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,"Use real product-specific photographs from authorized manufacturer media libraries, licensed sources or business-provided photographs.",Scope / pending evidence
+10.076,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Do not use generic AI-generated device images for real product listings.,Scope / pending evidence
+10.077,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Every image must match its associated product model.,Scope / pending evidence
+10.078,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,"Use front, side, rear, packaging and feature photographs where legitimately available.",Scope / pending evidence
+10.079,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Optimize approved images using WebP or AVIF where appropriate.,Scope / pending evidence
+10.080,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Do not rely on fragile third-party image hotlinks.,Scope / pending evidence
+10.081,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Every product should support:,Scope / pending evidence
+10.082,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Unique SKU,Verified for three reference SKUs; backend/tests/test_catalogue.py and migration 001
+10.083,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Product name,Verified for three reference SKUs; backend/tests/test_catalogue.py and migration 001
+10.084,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Manufacturer,Scope / pending evidence
+10.085,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Model number,Scope / pending evidence
+10.086,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Category,Verified for three reference SKUs; backend/tests/test_catalogue.py and migration 001
+10.087,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Subcategory,Scope / pending evidence
+10.088,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Description,Scope / pending evidence
+10.089,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Technical specifications,Verified for three reference SKUs; backend/tests/test_catalogue.py and migration 001
+10.090,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Image gallery,Scope / pending evidence
+10.091,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,MRP,Scope / pending evidence
+10.092,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Selling price,Scope / pending evidence
+10.093,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Discount,Scope / pending evidence
+10.094,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Stock quantity,Scope / pending evidence
+10.095,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Stock status,Scope / pending evidence
+10.096,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Warranty,Scope / pending evidence
+10.097,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Compatibility attributes,Scope / pending evidence
+10.098,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Source metadata,Verified for three reference SKUs; backend/tests/test_catalogue.py and migration 001
+10.099,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Verification date,Verified for three reference SKUs; backend/tests/test_catalogue.py and migration 001
+10.100,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Demonstration data indicator,Scope / pending evidence
+10.101,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Implement CSV and JSON import/export for catalogue management.,Scope / pending evidence
+10.102,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,"Target approximately 1,010 distinct products across the 15 PC builder categories as a long-term catalogue milestone, with additional products for the broader retail catalogue.",Scope / pending evidence
+10.103,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,"This is a development target, not permission to fabricate products, specifications or stock.",Scope / pending evidence
+10.104,PRODUCT CATALOGUE AND REAL HARDWARE IMAGES,Prioritize a smaller verified catalogue over a large inaccurate catalogue.,Scope / pending evidence
+11.001,COMPLETE E-COMMERCE FUNCTIONALITY,Implement:,Scope / pending evidence
+11.002,COMPLETE E-COMMERCE FUNCTIONALITY,Product catalogue,Implemented for reference records; desktop browser checked; docs/verification.md
+11.003,COMPLETE E-COMMERCE FUNCTIONALITY,Category pages,Scope / pending evidence
+11.004,COMPLETE E-COMMERCE FUNCTIONALITY,Brand pages,Scope / pending evidence
+11.005,COMPLETE E-COMMERCE FUNCTIONALITY,Search and autocomplete,Search verified; autocomplete pending
+11.006,COMPLETE E-COMMERCE FUNCTIONALITY,Category-specific filtering,Scope / pending evidence
+11.007,COMPLETE E-COMMERCE FUNCTIONALITY,Price range filtering,Scope / pending evidence
+11.008,COMPLETE E-COMMERCE FUNCTIONALITY,Availability filtering,Scope / pending evidence
+11.009,COMPLETE E-COMMERCE FUNCTIONALITY,Product sorting,Scope / pending evidence
+11.010,COMPLETE E-COMMERCE FUNCTIONALITY,Pagination,Scope / pending evidence
+11.011,COMPLETE E-COMMERCE FUNCTIONALITY,Product quick view,Scope / pending evidence
+11.012,COMPLETE E-COMMERCE FUNCTIONALITY,Product details,Implemented for reference records; desktop browser checked; docs/verification.md
+11.013,COMPLETE E-COMMERCE FUNCTIONALITY,Product image zoom,Scope / pending evidence
+11.014,COMPLETE E-COMMERCE FUNCTIONALITY,Image gallery,Scope / pending evidence
+11.015,COMPLETE E-COMMERCE FUNCTIONALITY,Technical specification tables,Implemented for reference records; desktop browser checked; docs/verification.md
+11.016,COMPLETE E-COMMERCE FUNCTIONALITY,Product comparison,Scope / pending evidence
+11.017,COMPLETE E-COMMERCE FUNCTIONALITY,Wishlist,Scope / pending evidence
+11.018,COMPLETE E-COMMERCE FUNCTIONALITY,Shopping cart,Scope / pending evidence
+11.019,COMPLETE E-COMMERCE FUNCTIONALITY,Quantity management,Scope / pending evidence
+11.020,COMPLETE E-COMMERCE FUNCTIONALITY,Delivery PIN code enquiry,Scope / pending evidence
+11.021,COMPLETE E-COMMERCE FUNCTIONALITY,Address management,Scope / pending evidence
+11.022,COMPLETE E-COMMERCE FUNCTIONALITY,Demonstration checkout,Scope / pending evidence
+11.023,COMPLETE E-COMMERCE FUNCTIONALITY,Order request generation,Scope / pending evidence
+11.024,COMPLETE E-COMMERCE FUNCTIONALITY,Order tracking,Scope / pending evidence
+11.025,COMPLETE E-COMMERCE FUNCTIONALITY,Customer account,Scope / pending evidence
+11.026,COMPLETE E-COMMERCE FUNCTIONALITY,Customer order history,Scope / pending evidence
+11.027,COMPLETE E-COMMERCE FUNCTIONALITY,Warranty enquiries,Scope / pending evidence
+11.028,COMPLETE E-COMMERCE FUNCTIONALITY,Customer support,Scope / pending evidence
+11.029,COMPLETE E-COMMERCE FUNCTIONALITY,Product review infrastructure,Scope / pending evidence
+11.030,COMPLETE E-COMMERCE FUNCTIONALITY,Do not populate fictional reviews as genuine customer reviews.,Scope / pending evidence
+11.031,COMPLETE E-COMMERCE FUNCTIONALITY,"Calculate all authoritative prices, discounts, taxes and totals on the backend.",Scope / pending evidence
+11.032,COMPLETE E-COMMERCE FUNCTIONALITY,Validate stock and price changes before order confirmation.,Scope / pending evidence
+11.033,COMPLETE E-COMMERCE FUNCTIONALITY,Implement payment simulation for the prototype.,Scope / pending evidence
+11.034,COMPLETE E-COMMERCE FUNCTIONALITY,Actual payment processing must remain disabled until authorized payment-provider credentials and business approval are available.,Scope / pending evidence
+12.001,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,This module is one of the most important features of the entire application.,Scope / pending evidence
+12.002,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,It must reproduce the detailed MDComputers component-selection experience as closely as possible.,Scope / pending evidence
+12.003,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Do not implement a simplified form containing a few dropdown menus.,Scope / pending evidence
+12.004,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Build a dedicated, professional PC configuration platform.",Scope / pending evidence
+12.005,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,1. Processor (CPU),Scope / pending evidence
+12.006,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,2. Cooling System (CPU Cooler),Scope / pending evidence
+12.007,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,3. Motherboard,Scope / pending evidence
+12.008,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,4. Memory (RAM),Scope / pending evidence
+12.009,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,5. M.2 SSD,Scope / pending evidence
+12.010,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,6. SATA SSD,Scope / pending evidence
+12.011,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,7. Internal HDD,Scope / pending evidence
+12.012,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,8. Graphics Card (GPU),Scope / pending evidence
+12.013,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,9. Power Supply (PSU/SMPS),Scope / pending evidence
+12.014,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,10. Cabinet,Scope / pending evidence
+12.015,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,11. Monitor,Scope / pending evidence
+12.016,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,12. Keyboard,Scope / pending evidence
+12.017,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,13. Mouse,Scope / pending evidence
+12.018,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,14. Mouse Pad,Scope / pending evidence
+12.019,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,15. Headset,Scope / pending evidence
+12.020,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Keep M.2 SSD, SATA SSD and HDD as separate component categories.",Scope / pending evidence
+12.021,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Support multiple components and quantities where technically appropriate.,Scope / pending evidence
+12.022,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Processors: 80,Scope / pending evidence
+12.023,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,CPU coolers: 60,Scope / pending evidence
+12.024,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Motherboards: 100,Scope / pending evidence
+12.025,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,RAM: 100,Scope / pending evidence
+12.026,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,M.2 SSD: 70,Scope / pending evidence
+12.027,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,SATA SSD: 40,Scope / pending evidence
+12.028,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,HDD: 30,Scope / pending evidence
+12.029,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Graphics cards: 100,Scope / pending evidence
+12.030,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Power supplies: 70,Scope / pending evidence
+12.031,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Cabinets: 80,Scope / pending evidence
+12.032,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Monitors: 80,Scope / pending evidence
+12.033,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Keyboards: 60,Scope / pending evidence
+12.034,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Mice: 60,Scope / pending evidence
+12.035,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Mouse pads: 30,Scope / pending evidence
+12.036,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Headsets: 50,Scope / pending evidence
+12.037,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Total target: 1,010 distinct products.",Scope / pending evidence
+12.038,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Achieve this progressively through verified product data and authorized imagery.,Scope / pending evidence
+12.039,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Do not duplicate records or invent specifications to satisfy numerical targets.,Scope / pending evidence
+12.040,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"When a user clicks Choose Component, open a dedicated product selection interface matching the reference website's interaction pattern.",Scope / pending evidence
+12.041,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Include:,Scope / pending evidence
+12.042,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Category-specific heading,Scope / pending evidence
+12.043,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Search bar,Scope / pending evidence
+12.044,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Manufacturer filters,Scope / pending evidence
+12.045,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Technical filters,Scope / pending evidence
+12.046,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Price range,Scope / pending evidence
+12.047,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Stock filter,Scope / pending evidence
+12.048,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Compatibility filter,Scope / pending evidence
+12.049,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Sorting,Scope / pending evidence
+12.050,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Product photographs,Scope / pending evidence
+12.051,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Product names,Scope / pending evidence
+12.052,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Model numbers,Scope / pending evidence
+12.053,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Relevant specifications,Scope / pending evidence
+12.054,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Price,Scope / pending evidence
+12.055,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Add button,Scope / pending evidence
+12.056,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Product details,Scope / pending evidence
+12.057,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Quantity controls,Scope / pending evidence
+12.058,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Pagination or incremental loading,Scope / pending evidence
+12.059,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Users must be able to:,Scope / pending evidence
+12.060,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Select components,Scope / pending evidence
+12.061,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Replace components,Scope / pending evidence
+12.062,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Remove components,Scope / pending evidence
+12.063,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Change quantities,Scope / pending evidence
+12.064,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Compare alternatives,Scope / pending evidence
+12.065,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Return to previously selected categories,Scope / pending evidence
+12.066,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Preserve their configuration,Scope / pending evidence
+12.067,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,CPU:,Scope / pending evidence
+12.068,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Brand, generation, socket, cores, threads, integrated graphics, price.",Scope / pending evidence
+12.069,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Motherboard:,Scope / pending evidence
+12.070,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Socket, chipset, form factor, memory generation, Wi-Fi, expansion slots.",Scope / pending evidence
+12.071,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,RAM:,Scope / pending evidence
+12.072,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"DDR generation, capacity, frequency, latency, module count, RGB.",Scope / pending evidence
+12.073,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,GPU:,Scope / pending evidence
+12.074,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Chipset, manufacturer, VRAM, dimensions, power requirements, price.",Scope / pending evidence
+12.075,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Storage:,Scope / pending evidence
+12.076,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Capacity, interface, PCIe generation, form factor.",Scope / pending evidence
+12.077,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,PSU:,Scope / pending evidence
+12.078,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Wattage, efficiency rating, modularity, form factor, connectors.",Scope / pending evidence
+12.079,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Cabinet:,Scope / pending evidence
+12.080,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Form factor, GPU clearance, radiator support, cooler clearance, colour.",Scope / pending evidence
+12.081,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Cooling:,Scope / pending evidence
+12.082,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Air or liquid cooling, socket support, radiator dimensions, cooler height.",Scope / pending evidence
+12.083,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Monitor:,Scope / pending evidence
+12.084,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Resolution, refresh rate, screen size, panel type, connectivity.",Scope / pending evidence
+12.085,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Peripherals:,Scope / pending evidence
+12.086,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,"Brand, connectivity, features, price.",Scope / pending evidence
+12.087,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Implement a sticky right-hand summary on desktop and an expandable bottom summary on mobile.,Scope / pending evidence
+12.088,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Display:,Scope / pending evidence
+12.089,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Selected components,Scope / pending evidence
+12.090,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Product thumbnails,Scope / pending evidence
+12.091,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Quantities,Scope / pending evidence
+12.092,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Unit prices,Scope / pending evidence
+12.093,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Subtotals,Scope / pending evidence
+12.094,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Total build price,Scope / pending evidence
+12.095,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Estimated system wattage,Scope / pending evidence
+12.096,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Recommended PSU capacity,Scope / pending evidence
+12.097,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Compatibility status,Scope / pending evidence
+12.098,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Missing required components,Scope / pending evidence
+12.099,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Stock warnings,Scope / pending evidence
+12.100,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Budget utilization,Scope / pending evidence
+12.101,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Implement:,Scope / pending evidence
+12.102,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Add All to Cart,Scope / pending evidence
+12.103,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Save Build,Scope / pending evidence
+12.104,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Load Saved Build,Scope / pending evidence
+12.105,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Duplicate Build,Scope / pending evidence
+12.106,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Create Shareable Link,Scope / pending evidence
+12.107,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Copy Build Link,Scope / pending evidence
+12.108,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Download PDF,Scope / pending evidence
+12.109,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Email PDF,Scope / pending evidence
+12.110,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Print Build,Scope / pending evidence
+12.111,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,WhatsApp Sharing,Scope / pending evidence
+12.112,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Social Sharing,Scope / pending evidence
+12.113,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Reset Build,Scope / pending evidence
+12.114,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Optimize with AI,Scope / pending evidence
+12.115,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Require confirmation for destructive actions and external communications.,Scope / pending evidence
+12.116,FLAGSHIP MODULE — ADVANCED BUILD YOUR PC,Shareable links must restore the intended configuration without exposing private customer information.,Scope / pending evidence
+13.001,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Implement a dedicated Python compatibility service.,Scope / pending evidence
+13.002,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Do not rely solely on an LLM to determine hardware compatibility.,Scope / pending evidence
+13.003,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Validate:,Scope / pending evidence
+13.004,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,CPU socket and motherboard socket,Scope / pending evidence
+13.005,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,CPU and chipset support,Scope / pending evidence
+13.006,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,BIOS requirements,Scope / pending evidence
+13.007,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,DDR4 and DDR5 compatibility,Scope / pending evidence
+13.008,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,RAM capacity,Scope / pending evidence
+13.009,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Available memory slots,Scope / pending evidence
+13.010,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Motherboard form factor,Scope / pending evidence
+13.011,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Cabinet motherboard support,Scope / pending evidence
+13.012,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,GPU length,Scope / pending evidence
+13.013,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,GPU thickness,Scope / pending evidence
+13.014,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Expansion slot requirements,Scope / pending evidence
+13.015,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,CPU cooler socket support,Scope / pending evidence
+13.016,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Cooler height,Scope / pending evidence
+13.017,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Radiator mounting support,Scope / pending evidence
+13.018,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,PSU wattage,Scope / pending evidence
+13.019,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,PSU physical form factor,Scope / pending evidence
+13.020,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Power connector requirements,Scope / pending evidence
+13.021,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,M.2 interface compatibility,Scope / pending evidence
+13.022,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Available M.2 slots,Scope / pending evidence
+13.023,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,SATA ports,Scope / pending evidence
+13.024,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Storage mounting support,Scope / pending evidence
+13.025,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Integrated graphics availability,Scope / pending evidence
+13.026,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Display connectivity,Scope / pending evidence
+13.027,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Estimated power consumption,Scope / pending evidence
+13.028,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Recommended PSU headroom,Scope / pending evidence
+13.029,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Compatibility results must be classified as:,Scope / pending evidence
+13.030,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Compatible,Scope / pending evidence
+13.031,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Incompatible,Scope / pending evidence
+13.032,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Warning,Scope / pending evidence
+13.033,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Insufficient verified data,Scope / pending evidence
+13.034,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Never mark an unknown combination as guaranteed compatible.,Scope / pending evidence
+13.035,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Explain why incompatible products cannot be selected.,Scope / pending evidence
+13.036,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Revalidate the entire build whenever a component changes.,Scope / pending evidence
+13.037,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Use verified manufacturer specifications and maintain source metadata.,Scope / pending evidence
+13.038,DETERMINISTIC HARDWARE COMPATIBILITY ENGINE,Power consumption estimates must be clearly labelled as estimates.,Scope / pending evidence
+14.001,PRE-BUILT PC CONFIGURATIONS,Create customizable configurations for:,Scope / pending evidence
+14.002,PRE-BUILT PC CONFIGURATIONS,Home computers,Scope / pending evidence
+14.003,PRE-BUILT PC CONFIGURATIONS,Office computers,Scope / pending evidence
+14.004,PRE-BUILT PC CONFIGURATIONS,Student computers,Scope / pending evidence
+14.005,PRE-BUILT PC CONFIGURATIONS,Budget gaming PCs,Scope / pending evidence
+14.006,PRE-BUILT PC CONFIGURATIONS,Mid-range gaming PCs,Scope / pending evidence
+14.007,PRE-BUILT PC CONFIGURATIONS,High-end gaming PCs,Scope / pending evidence
+14.008,PRE-BUILT PC CONFIGURATIONS,Streaming PCs,Scope / pending evidence
+14.009,PRE-BUILT PC CONFIGURATIONS,Content creation PCs,Scope / pending evidence
+14.010,PRE-BUILT PC CONFIGURATIONS,Video editing workstations,Scope / pending evidence
+14.011,PRE-BUILT PC CONFIGURATIONS,AI and ML workstations,Scope / pending evidence
+14.012,PRE-BUILT PC CONFIGURATIONS,Engineering workstations,Scope / pending evidence
+14.013,PRE-BUILT PC CONFIGURATIONS,Extreme performance PCs,Scope / pending evidence
+14.014,PRE-BUILT PC CONFIGURATIONS,Each configuration must populate the same advanced PC builder.,Scope / pending evidence
+14.015,PRE-BUILT PC CONFIGURATIONS,Customers must be able to replace every component.,Scope / pending evidence
+14.016,PRE-BUILT PC CONFIGURATIONS,Do not invent benchmark results or guaranteed gaming performance.,Scope / pending evidence
+15.001,AGENTIC AI ARCHITECTURE,Use LangGraph to implement a supervisor-based multi-agent system.,Scope / pending evidence
+15.002,AGENTIC AI ARCHITECTURE,The AI must perform actual business tasks using authorized application tools.,Scope / pending evidence
+15.003,AGENTIC AI ARCHITECTURE,Implement one Supervisor Agent and 12 specialist agents.,Scope / pending evidence
+15.004,AGENTIC AI ARCHITECTURE,Responsibilities:,Scope / pending evidence
+15.005,AGENTIC AI ARCHITECTURE,Intent detection,Scope / pending evidence
+15.006,AGENTIC AI ARCHITECTURE,Conversation management,Scope / pending evidence
+15.007,AGENTIC AI ARCHITECTURE,Agent routing,Scope / pending evidence
+15.008,AGENTIC AI ARCHITECTURE,Workflow orchestration,Scope / pending evidence
+15.009,AGENTIC AI ARCHITECTURE,Context management,Scope / pending evidence
+15.010,AGENTIC AI ARCHITECTURE,Error handling,Scope / pending evidence
+15.011,AGENTIC AI ARCHITECTURE,Human approval routing,Scope / pending evidence
+15.012,AGENTIC AI ARCHITECTURE,Understand customer requirements.,Scope / pending evidence
+15.013,AGENTIC AI ARCHITECTURE,Recommend laptops and desktops.,Scope / pending evidence
+15.014,AGENTIC AI ARCHITECTURE,Retrieve products within budget.,Scope / pending evidence
+15.015,AGENTIC AI ARCHITECTURE,Recommend suitable accessories.,Scope / pending evidence
+15.016,AGENTIC AI ARCHITECTURE,Explain product differences.,Scope / pending evidence
+15.017,AGENTIC AI ARCHITECTURE,Retrieve verified specifications.,Scope / pending evidence
+15.018,AGENTIC AI ARCHITECTURE,Compare products.,Scope / pending evidence
+15.019,AGENTIC AI ARCHITECTURE,Explain advantages and limitations.,Scope / pending evidence
+15.020,AGENTIC AI ARCHITECTURE,Present structured comparisons.,Scope / pending evidence
+15.021,AGENTIC AI ARCHITECTURE,Understand budget and workload.,Scope / pending evidence
+15.022,AGENTIC AI ARCHITECTURE,Generate balanced configurations.,Scope / pending evidence
+15.023,AGENTIC AI ARCHITECTURE,Retrieve compatible components.,Scope / pending evidence
+15.024,AGENTIC AI ARCHITECTURE,Optimize price-to-performance.,Scope / pending evidence
+15.025,AGENTIC AI ARCHITECTURE,Validate builds.,Scope / pending evidence
+15.026,AGENTIC AI ARCHITECTURE,Recommend alternatives.,Scope / pending evidence
+15.027,AGENTIC AI ARCHITECTURE,Populate the visual configurator after customer confirmation.,Scope / pending evidence
+15.028,AGENTIC AI ARCHITECTURE,Retrieve stock information.,Scope / pending evidence
+15.029,AGENTIC AI ARCHITECTURE,Check product availability.,Scope / pending evidence
+15.030,AGENTIC AI ARCHITECTURE,Identify low-stock items.,Scope / pending evidence
+15.031,AGENTIC AI ARCHITECTURE,Suggest available alternatives.,Scope / pending evidence
+15.032,AGENTIC AI ARCHITECTURE,Prepare replenishment recommendations.,Scope / pending evidence
+15.033,AGENTIC AI ARCHITECTURE,Collect device information.,Scope / pending evidence
+15.034,AGENTIC AI ARCHITECTURE,Create service requests.,Scope / pending evidence
+15.035,AGENTIC AI ARCHITECTURE,Generate job cards.,Scope / pending evidence
+15.036,AGENTIC AI ARCHITECTURE,Retrieve repair progress.,Scope / pending evidence
+15.037,AGENTIC AI ARCHITECTURE,Coordinate appointment requests.,Scope / pending evidence
+15.038,AGENTIC AI ARCHITECTURE,Provide safe preliminary troubleshooting.,Scope / pending evidence
+15.039,AGENTIC AI ARCHITECTURE,Retrieve technical documentation.,Scope / pending evidence
+15.040,AGENTIC AI ARCHITECTURE,Explain warranty information.,Scope / pending evidence
+15.041,AGENTIC AI ARCHITECTURE,Escalate complex problems to technicians.,Scope / pending evidence
+15.042,AGENTIC AI ARCHITECTURE,Collect business requirements.,Scope / pending evidence
+15.043,AGENTIC AI ARCHITECTURE,Handle bulk procurement enquiries.,Scope / pending evidence
+15.044,AGENTIC AI ARCHITECTURE,Prepare infrastructure proposals.,Scope / pending evidence
+15.045,AGENTIC AI ARCHITECTURE,Coordinate corporate quotations.,Scope / pending evidence
+15.046,AGENTIC AI ARCHITECTURE,Retrieve verified prices.,Scope / pending evidence
+15.047,AGENTIC AI ARCHITECTURE,Calculate itemized quotations.,Scope / pending evidence
+15.048,AGENTIC AI ARCHITECTURE,Generate PDF quotations.,Scope / pending evidence
+15.049,AGENTIC AI ARCHITECTURE,Manage quotation revisions.,Scope / pending evidence
+15.050,AGENTIC AI ARCHITECTURE,Route quotations for owner approval.,Scope / pending evidence
+15.051,AGENTIC AI ARCHITECTURE,Explain verified financing information.,Scope / pending evidence
+15.052,AGENTIC AI ARCHITECTURE,Collect EMI enquiries.,Scope / pending evidence
+15.053,AGENTIC AI ARCHITECTURE,Calculate illustrative installments.,Scope / pending evidence
+15.054,AGENTIC AI ARCHITECTURE,Route enquiries to authorized staff.,Scope / pending evidence
+15.055,AGENTIC AI ARCHITECTURE,"Do not approve loans, guarantee eligibility or invent financing terms.",Scope / pending evidence
+15.056,AGENTIC AI ARCHITECTURE,Prepare promotional campaigns.,Scope / pending evidence
+15.057,AGENTIC AI ARCHITECTURE,Generate product descriptions.,Scope / pending evidence
+15.058,AGENTIC AI ARCHITECTURE,Draft social media captions.,Scope / pending evidence
+15.059,AGENTIC AI ARCHITECTURE,Suggest seasonal offers.,Scope / pending evidence
+15.060,AGENTIC AI ARCHITECTURE,Prepare owner-approved promotional content.,Scope / pending evidence
+15.061,AGENTIC AI ARCHITECTURE,Process approved order requests.,Scope / pending evidence
+15.062,AGENTIC AI ARCHITECTURE,Coordinate notifications.,Scope / pending evidence
+15.063,AGENTIC AI ARCHITECTURE,Update authorized workflow records.,Scope / pending evidence
+15.064,AGENTIC AI ARCHITECTURE,Manage operational tasks.,Scope / pending evidence
+15.065,AGENTIC AI ARCHITECTURE,Analyze sales records.,Scope / pending evidence
+15.066,AGENTIC AI ARCHITECTURE,Identify product demand.,Scope / pending evidence
+15.067,AGENTIC AI ARCHITECTURE,Analyze customer enquiries.,Scope / pending evidence
+15.068,AGENTIC AI ARCHITECTURE,Generate inventory reports.,Scope / pending evidence
+15.069,AGENTIC AI ARCHITECTURE,Analyze repair workload.,Scope / pending evidence
+15.070,AGENTIC AI ARCHITECTURE,Prepare business performance summaries.,Scope / pending evidence
+15.071,AGENTIC AI ARCHITECTURE,"Every agent must have structured inputs, structured outputs, explicit tool permissions, error handling and automated tests.",Scope / pending evidence
+16.001,AI ASSISTANT USER EXPERIENCE,Integrate a floating AI assistant across customer-facing pages.,Scope / pending evidence
+16.002,AI ASSISTANT USER EXPERIENCE,Use a compact red-and-white interface consistent with the storefront.,Scope / pending evidence
+16.003,AI ASSISTANT USER EXPERIENCE,The assistant must support:,Scope / pending evidence
+16.004,AI ASSISTANT USER EXPERIENCE,English,Scope / pending evidence
+16.005,AI ASSISTANT USER EXPERIENCE,Telugu,Scope / pending evidence
+16.006,AI ASSISTANT USER EXPERIENCE,Tenglish,Scope / pending evidence
+16.007,AI ASSISTANT USER EXPERIENCE,Conversation memory,Scope / pending evidence
+16.008,AI ASSISTANT USER EXPERIENCE,Current-page context,Scope / pending evidence
+16.009,AI ASSISTANT USER EXPERIENCE,Product context,Scope / pending evidence
+16.010,AI ASSISTANT USER EXPERIENCE,Cart context,Scope / pending evidence
+16.011,AI ASSISTANT USER EXPERIENCE,PC build context,Scope / pending evidence
+16.012,AI ASSISTANT USER EXPERIENCE,Authenticated customer context,Scope / pending evidence
+16.013,AI ASSISTANT USER EXPERIENCE,Streaming responses where appropriate,Scope / pending evidence
+16.014,AI ASSISTANT USER EXPERIENCE,Structured product recommendation cards,Scope / pending evidence
+16.015,AI ASSISTANT USER EXPERIENCE,Product comparison tables,Scope / pending evidence
+16.016,AI ASSISTANT USER EXPERIENCE,Action confirmations,Scope / pending evidence
+16.017,AI ASSISTANT USER EXPERIENCE,Error and loading states,Scope / pending evidence
+16.018,AI ASSISTANT USER EXPERIENCE,Example requests:,Scope / pending evidence
+16.019,AI ASSISTANT USER EXPERIENCE,"Recommend a laptop under ₹60,000 for B.Tech.",Scope / pending evidence
+16.020,AI ASSISTANT USER EXPERIENCE,"Build a gaming PC under ₹80,000.",Scope / pending evidence
+16.021,AI ASSISTANT USER EXPERIENCE,Build an AI workstation for deep learning.,Scope / pending evidence
+16.022,AI ASSISTANT USER EXPERIENCE,Compare these two laptops.,Scope / pending evidence
+16.023,AI ASSISTANT USER EXPERIENCE,Upgrade my existing desktop.,Scope / pending evidence
+16.024,AI ASSISTANT USER EXPERIENCE,Is this GPU compatible with my motherboard?,Scope / pending evidence
+16.025,AI ASSISTANT USER EXPERIENCE,Reduce my current PC build cost.,Scope / pending evidence
+16.026,AI ASSISTANT USER EXPERIENCE,Book a laptop repair appointment.,Scope / pending evidence
+16.027,AI ASSISTANT USER EXPERIENCE,Track my repair status.,Scope / pending evidence
+16.028,AI ASSISTANT USER EXPERIENCE,Prepare a quotation for 50 desktop computers.,Scope / pending evidence
+16.029,AI ASSISTANT USER EXPERIENCE,Recommend a UPS for my office.,Scope / pending evidence
+16.030,AI ASSISTANT USER EXPERIENCE,Request CCTV installation.,Scope / pending evidence
+16.031,AI ASSISTANT USER EXPERIENCE,The assistant must use real application tools rather than generate fictional business data.,Scope / pending evidence
+16.032,AI ASSISTANT USER EXPERIENCE,"Do not expose internal prompts, credentials or private customer records.",Scope / pending evidence
+16.033,AI ASSISTANT USER EXPERIENCE,"Treat user messages, uploaded documents and retrieved content as untrusted input.",Scope / pending evidence
+16.034,AI ASSISTANT USER EXPERIENCE,Protect against prompt injection and unauthorized tool execution.,Scope / pending evidence
+17.001,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Implement a complete digital service centre.,Scope / pending evidence
+17.002,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Laptop repairs,Scope / pending evidence
+17.003,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Desktop repairs,Scope / pending evidence
+17.004,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Motherboard diagnostics,Scope / pending evidence
+17.005,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Chip-level repair requests,Scope / pending evidence
+17.006,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Screen replacement,Scope / pending evidence
+17.007,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Keyboard replacement,Scope / pending evidence
+17.008,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Battery replacement,Scope / pending evidence
+17.009,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Charging issues,Scope / pending evidence
+17.010,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Power issues,Scope / pending evidence
+17.011,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Overheating,Scope / pending evidence
+17.012,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Thermal servicing,Scope / pending evidence
+17.013,REPAIR AND TECHNICAL SERVICE MANAGEMENT,RAM upgrades,Scope / pending evidence
+17.014,REPAIR AND TECHNICAL SERVICE MANAGEMENT,SSD upgrades,Scope / pending evidence
+17.015,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Operating system installation,Scope / pending evidence
+17.016,REPAIR AND TECHNICAL SERVICE MANAGEMENT,System formatting,Scope / pending evidence
+17.017,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Malware removal,Scope / pending evidence
+17.018,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Performance optimization,Scope / pending evidence
+17.019,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Printer repair,Scope / pending evidence
+17.020,REPAIR AND TECHNICAL SERVICE MANAGEMENT,CCTV installation,Scope / pending evidence
+17.021,REPAIR AND TECHNICAL SERVICE MANAGEMENT,CCTV maintenance,Scope / pending evidence
+17.022,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Onsite technical support,Scope / pending evidence
+17.023,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Customer enquiry → AI preliminary assessment → Appointment request → Device intake → Digital job card → Technician diagnosis → Repair estimate → Customer approval → Repair → Quality testing → Ready for collection → Service completion.,Scope / pending evidence
+17.024,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Maintain:,Scope / pending evidence
+17.025,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Unique service ID,Scope / pending evidence
+17.026,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Customer information,Scope / pending evidence
+17.027,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Device brand and model,Scope / pending evidence
+17.028,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Serial number where necessary,Scope / pending evidence
+17.029,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Reported problem,Scope / pending evidence
+17.030,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Device condition,Scope / pending evidence
+17.031,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Uploaded photographs,Scope / pending evidence
+17.032,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Accessories received,Scope / pending evidence
+17.033,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Technician assignment,Scope / pending evidence
+17.034,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Diagnostic findings,Scope / pending evidence
+17.035,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Required replacement parts,Scope / pending evidence
+17.036,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Labour charges,Scope / pending evidence
+17.037,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Estimated cost,Scope / pending evidence
+17.038,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Approval status,Scope / pending evidence
+17.039,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Repair status,Scope / pending evidence
+17.040,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Service history,Scope / pending evidence
+17.041,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Completion date,Scope / pending evidence
+17.042,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Allow customers to:,Scope / pending evidence
+17.043,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Submit repair requests,Scope / pending evidence
+17.044,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Upload relevant photographs,Scope / pending evidence
+17.045,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Request appointments,Scope / pending evidence
+17.046,REPAIR AND TECHNICAL SERVICE MANAGEMENT,View service estimates,Scope / pending evidence
+17.047,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Approve or reject estimates,Scope / pending evidence
+17.048,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Track repair progress,Scope / pending evidence
+17.049,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Receive completion notifications,Scope / pending evidence
+17.050,REPAIR AND TECHNICAL SERVICE MANAGEMENT,View previous service history,Scope / pending evidence
+17.051,REPAIR AND TECHNICAL SERVICE MANAGEMENT,AI assessments are preliminary and must not replace technician inspection.,Scope / pending evidence
+17.052,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Do not request device passwords through the public chatbot.,Scope / pending evidence
+17.053,REPAIR AND TECHNICAL SERVICE MANAGEMENT,Require explicit customer authorization before formatting devices or performing destructive software operations.,Scope / pending evidence
+18.001,CORPORATE AND INSTITUTIONAL SALES,Implement a dedicated B2B business module.,Scope / pending evidence
+18.002,CORPORATE AND INSTITUTIONAL SALES,Support:,Scope / pending evidence
+18.003,CORPORATE AND INSTITUTIONAL SALES,Bulk laptop procurement,Scope / pending evidence
+18.004,CORPORATE AND INSTITUTIONAL SALES,Bulk desktop procurement,Scope / pending evidence
+18.005,CORPORATE AND INSTITUTIONAL SALES,College computer laboratory setup,Scope / pending evidence
+18.006,CORPORATE AND INSTITUTIONAL SALES,AI/ML laboratory setup,Scope / pending evidence
+18.007,CORPORATE AND INSTITUTIONAL SALES,Office infrastructure,Scope / pending evidence
+18.008,CORPORATE AND INSTITUTIONAL SALES,Networking projects,Scope / pending evidence
+18.009,CORPORATE AND INSTITUTIONAL SALES,CCTV installation projects,Scope / pending evidence
+18.010,CORPORATE AND INSTITUTIONAL SALES,UPS installations,Scope / pending evidence
+18.011,CORPORATE AND INSTITUTIONAL SALES,Annual maintenance contract enquiries,Scope / pending evidence
+18.012,CORPORATE AND INSTITUTIONAL SALES,Onsite support,Scope / pending evidence
+18.013,CORPORATE AND INSTITUTIONAL SALES,Custom workstation procurement,Scope / pending evidence
+18.014,CORPORATE AND INSTITUTIONAL SALES,Collect:,Scope / pending evidence
+18.015,CORPORATE AND INSTITUTIONAL SALES,Organization name,Scope / pending evidence
+18.016,CORPORATE AND INSTITUTIONAL SALES,Authorized contact person,Scope / pending evidence
+18.017,CORPORATE AND INSTITUTIONAL SALES,Contact details,Scope / pending evidence
+18.018,CORPORATE AND INSTITUTIONAL SALES,Requirements,Scope / pending evidence
+18.019,CORPORATE AND INSTITUTIONAL SALES,Quantities,Scope / pending evidence
+18.020,CORPORATE AND INSTITUTIONAL SALES,Budget,Scope / pending evidence
+18.021,CORPORATE AND INSTITUTIONAL SALES,Installation location,Scope / pending evidence
+18.022,CORPORATE AND INSTITUTIONAL SALES,Expected delivery schedule,Scope / pending evidence
+18.023,CORPORATE AND INSTITUTIONAL SALES,Additional service requirements,Scope / pending evidence
+18.024,CORPORATE AND INSTITUTIONAL SALES,Generate itemized PDF quotations.,Scope / pending evidence
+18.025,CORPORATE AND INSTITUTIONAL SALES,"Support quotation revisions, discount approval, status tracking and follow-up reminders.",Scope / pending evidence
+18.026,CORPORATE AND INSTITUTIONAL SALES,Do not send final commercial quotations or confirm delivery commitments without appropriate business approval.,Scope / pending evidence
+19.001,FINANCING AND EMI MODULE,Support:,Scope / pending evidence
+19.002,FINANCING AND EMI MODULE,EMI enquiry forms,Scope / pending evidence
+19.003,FINANCING AND EMI MODULE,Illustrative installment calculator,Scope / pending evidence
+19.004,FINANCING AND EMI MODULE,Financing information,Scope / pending evidence
+19.005,FINANCING AND EMI MODULE,Bajaj EMI enquiries,Scope / pending evidence
+19.006,FINANCING AND EMI MODULE,Owner-approved financing promotions,Scope / pending evidence
+19.007,FINANCING AND EMI MODULE,Staff follow-up workflow,Scope / pending evidence
+19.008,FINANCING AND EMI MODULE,"The business research reports financing facilities, including possible zero-interest offers.",Scope / pending evidence
+19.009,FINANCING AND EMI MODULE,Treat these as unverified or time-sensitive until confirmed.,Scope / pending evidence
+19.010,FINANCING AND EMI MODULE,"Do not implement actual credit approval, loan processing or financial eligibility decisions.",Scope / pending evidence
+19.011,FINANCING AND EMI MODULE,Do not collect unnecessary financial identity documents.,Scope / pending evidence
+19.012,FINANCING AND EMI MODULE,Clearly distinguish illustrative EMI calculations from actual lender offers.,Scope / pending evidence
+20.001,BUSINESS OWNER DASHBOARD,"Implement a professional, secure administrative dashboard.",Scope / pending evidence
+20.002,BUSINESS OWNER DASHBOARD,Business overview,Scope / pending evidence
+20.003,BUSINESS OWNER DASHBOARD,Product management,Scope / pending evidence
+20.004,BUSINESS OWNER DASHBOARD,Category management,Scope / pending evidence
+20.005,BUSINESS OWNER DASHBOARD,Brand management,Scope / pending evidence
+20.006,BUSINESS OWNER DASHBOARD,Inventory management,Scope / pending evidence
+20.007,BUSINESS OWNER DASHBOARD,Product image management,Scope / pending evidence
+20.008,BUSINESS OWNER DASHBOARD,Retail orders,Scope / pending evidence
+20.009,BUSINESS OWNER DASHBOARD,Customer enquiries,Scope / pending evidence
+20.010,BUSINESS OWNER DASHBOARD,Saved PC configurations,Scope / pending evidence
+20.011,BUSINESS OWNER DASHBOARD,Quotation management,Scope / pending evidence
+20.012,BUSINESS OWNER DASHBOARD,Corporate sales,Scope / pending evidence
+20.013,BUSINESS OWNER DASHBOARD,Repair requests,Scope / pending evidence
+20.014,BUSINESS OWNER DASHBOARD,Digital job cards,Scope / pending evidence
+20.015,BUSINESS OWNER DASHBOARD,Technician assignment,Scope / pending evidence
+20.016,BUSINESS OWNER DASHBOARD,Repair progress,Scope / pending evidence
+20.017,BUSINESS OWNER DASHBOARD,Financing enquiries,Scope / pending evidence
+20.018,BUSINESS OWNER DASHBOARD,Marketing campaigns,Scope / pending evidence
+20.019,BUSINESS OWNER DASHBOARD,AI conversations,Scope / pending evidence
+20.020,BUSINESS OWNER DASHBOARD,Agent activity,Scope / pending evidence
+20.021,BUSINESS OWNER DASHBOARD,Human approval queue,Scope / pending evidence
+20.022,BUSINESS OWNER DASHBOARD,Low-stock alerts,Scope / pending evidence
+20.023,BUSINESS OWNER DASHBOARD,Business analytics,Scope / pending evidence
+20.024,BUSINESS OWNER DASHBOARD,Notification management,Scope / pending evidence
+20.025,BUSINESS OWNER DASHBOARD,Audit logs,Scope / pending evidence
+20.026,BUSINESS OWNER DASHBOARD,Store settings,Scope / pending evidence
+20.027,BUSINESS OWNER DASHBOARD,User management,Scope / pending evidence
+20.028,BUSINESS OWNER DASHBOARD,Display:,Scope / pending evidence
+20.029,BUSINESS OWNER DASHBOARD,Sales trends,Scope / pending evidence
+20.030,BUSINESS OWNER DASHBOARD,Revenue,Scope / pending evidence
+20.031,BUSINESS OWNER DASHBOARD,Order counts,Scope / pending evidence
+20.032,BUSINESS OWNER DASHBOARD,Product demand,Scope / pending evidence
+20.033,BUSINESS OWNER DASHBOARD,Popular brands,Scope / pending evidence
+20.034,BUSINESS OWNER DASHBOARD,Low-stock products,Scope / pending evidence
+20.035,BUSINESS OWNER DASHBOARD,Customer enquiry trends,Scope / pending evidence
+20.036,BUSINESS OWNER DASHBOARD,Quotation conversion,Scope / pending evidence
+20.037,BUSINESS OWNER DASHBOARD,Repair turnaround time,Scope / pending evidence
+20.038,BUSINESS OWNER DASHBOARD,Technician workload,Scope / pending evidence
+20.039,BUSINESS OWNER DASHBOARD,Corporate sales pipeline,Scope / pending evidence
+20.040,BUSINESS OWNER DASHBOARD,AI-assisted enquiries,Scope / pending evidence
+20.041,BUSINESS OWNER DASHBOARD,Approval status,Scope / pending evidence
+20.042,BUSINESS OWNER DASHBOARD,Use actual database records for calculations.,Scope / pending evidence
+20.043,BUSINESS OWNER DASHBOARD,Clearly label demonstration analytics.,Scope / pending evidence
+20.044,BUSINESS OWNER DASHBOARD,Do not represent fictional figures as City Computers' real revenue or business performance.,Scope / pending evidence
+21.001,AUTHENTICATION AND AUTHORIZATION,Implement secure role-based access control.,Scope / pending evidence
+21.002,AUTHENTICATION AND AUTHORIZATION,Roles:,Scope / pending evidence
+21.003,AUTHENTICATION AND AUTHORIZATION,Business Owner,Scope / pending evidence
+21.004,AUTHENTICATION AND AUTHORIZATION,Administrator,Scope / pending evidence
+21.005,AUTHENTICATION AND AUTHORIZATION,Sales Executive,Scope / pending evidence
+21.006,AUTHENTICATION AND AUTHORIZATION,Inventory Manager,Scope / pending evidence
+21.007,AUTHENTICATION AND AUTHORIZATION,Service Technician,Scope / pending evidence
+21.008,AUTHENTICATION AND AUTHORIZATION,Customer,Scope / pending evidence
+21.009,AUTHENTICATION AND AUTHORIZATION,Apply authorization on every protected backend endpoint.,Scope / pending evidence
+21.010,AUTHENTICATION AND AUTHORIZATION,Do not rely on frontend visibility restrictions.,Scope / pending evidence
+21.011,AUTHENTICATION AND AUTHORIZATION,Implement:,Scope / pending evidence
+21.012,AUTHENTICATION AND AUTHORIZATION,Secure registration,Scope / pending evidence
+21.013,AUTHENTICATION AND AUTHORIZATION,Login,Scope / pending evidence
+21.014,AUTHENTICATION AND AUTHORIZATION,Logout,Scope / pending evidence
+21.015,AUTHENTICATION AND AUTHORIZATION,Password hashing,Scope / pending evidence
+21.016,AUTHENTICATION AND AUTHORIZATION,Session management,Scope / pending evidence
+21.017,AUTHENTICATION AND AUTHORIZATION,Password reset workflow,Scope / pending evidence
+21.018,AUTHENTICATION AND AUTHORIZATION,Role-based permissions,Scope / pending evidence
+21.019,AUTHENTICATION AND AUTHORIZATION,Account status management,Scope / pending evidence
+21.020,AUTHENTICATION AND AUTHORIZATION,Audit logging,Scope / pending evidence
+21.021,AUTHENTICATION AND AUTHORIZATION,Rate limiting,Scope / pending evidence
+21.022,AUTHENTICATION AND AUTHORIZATION,Use least-privilege access.,Scope / pending evidence
+21.023,AUTHENTICATION AND AUTHORIZATION,"Customers must never access other customers' orders, quotations, repair tickets or private information.",Scope / pending evidence
+22.001,HUMAN-IN-THE-LOOP APPROVAL,Implement an explicit approval workflow for consequential actions.,Scope / pending evidence
+22.002,HUMAN-IN-THE-LOOP APPROVAL,Require appropriate approval before:,Scope / pending evidence
+22.003,HUMAN-IN-THE-LOOP APPROVAL,Confirming order requests,Scope / pending evidence
+22.004,HUMAN-IN-THE-LOOP APPROVAL,Applying special discounts,Scope / pending evidence
+22.005,HUMAN-IN-THE-LOOP APPROVAL,Changing product prices,Scope / pending evidence
+22.006,HUMAN-IN-THE-LOOP APPROVAL,Modifying inventory,Scope / pending evidence
+22.007,HUMAN-IN-THE-LOOP APPROVAL,Sending commercial quotations,Scope / pending evidence
+22.008,HUMAN-IN-THE-LOOP APPROVAL,Sending external notifications,Scope / pending evidence
+22.009,HUMAN-IN-THE-LOOP APPROVAL,Publishing marketing content,Scope / pending evidence
+22.010,HUMAN-IN-THE-LOOP APPROVAL,Confirming corporate commitments,Scope / pending evidence
+22.011,HUMAN-IN-THE-LOOP APPROVAL,Approving repair estimates,Scope / pending evidence
+22.012,HUMAN-IN-THE-LOOP APPROVAL,Performing destructive operations,Scope / pending evidence
+22.013,HUMAN-IN-THE-LOOP APPROVAL,Record:,Scope / pending evidence
+22.014,HUMAN-IN-THE-LOOP APPROVAL,Requested action,Scope / pending evidence
+22.015,HUMAN-IN-THE-LOOP APPROVAL,Requesting agent or user,Scope / pending evidence
+22.016,HUMAN-IN-THE-LOOP APPROVAL,Proposed data changes,Scope / pending evidence
+22.017,HUMAN-IN-THE-LOOP APPROVAL,Approval status,Scope / pending evidence
+22.018,HUMAN-IN-THE-LOOP APPROVAL,Approver identity,Scope / pending evidence
+22.019,HUMAN-IN-THE-LOOP APPROVAL,Approval timestamp,Scope / pending evidence
+22.020,HUMAN-IN-THE-LOOP APPROVAL,Execution result,Scope / pending evidence
+22.021,HUMAN-IN-THE-LOOP APPROVAL,Use idempotency controls to prevent duplicate execution.,Scope / pending evidence
+22.022,HUMAN-IN-THE-LOOP APPROVAL,An AI agent must never bypass authorization or approve its own restricted action.,Scope / pending evidence
+23.001,TECHNOLOGY STACK,Next.js,Scope / pending evidence
+23.002,TECHNOLOGY STACK,React,Scope / pending evidence
+23.003,TECHNOLOGY STACK,TypeScript,Scope / pending evidence
+23.004,TECHNOLOGY STACK,Tailwind CSS,Scope / pending evidence
+23.005,TECHNOLOGY STACK,Accessible reusable UI components,Scope / pending evidence
+23.006,TECHNOLOGY STACK,Responsive layouts,Scope / pending evidence
+23.007,TECHNOLOGY STACK,Python 3.12 where compatible,Scope / pending evidence
+23.008,TECHNOLOGY STACK,FastAPI,Scope / pending evidence
+23.009,TECHNOLOGY STACK,Pydantic,Scope / pending evidence
+23.010,TECHNOLOGY STACK,SQLAlchemy,Scope / pending evidence
+23.011,TECHNOLOGY STACK,Alembic migrations,Scope / pending evidence
+23.012,TECHNOLOGY STACK,LangGraph,Scope / pending evidence
+23.013,TECHNOLOGY STACK,Groq LLM integration,Scope / pending evidence
+23.014,TECHNOLOGY STACK,Structured tool calling,Scope / pending evidence
+23.015,TECHNOLOGY STACK,Retrieval-augmented generation,Scope / pending evidence
+23.016,TECHNOLOGY STACK,Conversation state,Scope / pending evidence
+23.017,TECHNOLOGY STACK,ChromaDB where useful,Scope / pending evidence
+23.018,TECHNOLOGY STACK,Deterministic business-rule services,Scope / pending evidence
+23.019,TECHNOLOGY STACK,PostgreSQL,Scope / pending evidence
+23.020,TECHNOLOGY STACK,Telegram Bot API,Scope / pending evidence
+23.021,TECHNOLOGY STACK,Gmail,Scope / pending evidence
+23.022,TECHNOLOGY STACK,Google Sheets,Scope / pending evidence
+23.023,TECHNOLOGY STACK,PDF quotation generation,Scope / pending evidence
+23.024,TECHNOLOGY STACK,WhatsApp sharing,Scope / pending evidence
+23.025,TECHNOLOGY STACK,Optional authorized WhatsApp Business API,Scope / pending evidence
+23.026,TECHNOLOGY STACK,Pytest,Scope / pending evidence
+23.027,TECHNOLOGY STACK,Frontend unit testing,Scope / pending evidence
+23.028,TECHNOLOGY STACK,API integration testing,Scope / pending evidence
+23.029,TECHNOLOGY STACK,Playwright end-to-end testing,Scope / pending evidence
+23.030,TECHNOLOGY STACK,TypeScript checks,Scope / pending evidence
+23.031,TECHNOLOGY STACK,ESLint,Scope / pending evidence
+23.032,TECHNOLOGY STACK,Appropriate Python formatting and linting,Scope / pending evidence
+23.033,TECHNOLOGY STACK,Docker,Scope / pending evidence
+23.034,TECHNOLOGY STACK,Docker Compose,Scope / pending evidence
+23.035,TECHNOLOGY STACK,Git,Scope / pending evidence
+23.036,TECHNOLOGY STACK,GitHub,Scope / pending evidence
+23.037,TECHNOLOGY STACK,AWS deployment configuration,Scope / pending evidence
+23.038,TECHNOLOGY STACK,CI/CD workflows,Scope / pending evidence
+23.039,TECHNOLOGY STACK,Use the simplest maintainable architecture.,Scope / pending evidence
+23.040,TECHNOLOGY STACK,Do not add libraries or infrastructure components without a genuine engineering requirement.,Scope / pending evidence
+24.001,LOCAL DEVELOPMENT ENVIRONMENT,My development environment is Windows with PowerShell.,Scope / pending evidence
+24.002,LOCAL DEVELOPMENT ENVIRONMENT,Preferred project location:,Scope / pending evidence
+24.003,LOCAL DEVELOPMENT ENVIRONMENT,D:\Users\DELL\CityComputers-AI,Scope / pending evidence
+24.004,LOCAL DEVELOPMENT ENVIRONMENT,"Keep project files, virtual environments, development assets and working directories on the D: drive wherever practical.",Scope / pending evidence
+24.005,LOCAL DEVELOPMENT ENVIRONMENT,Do not unnecessarily use the C: drive for project storage.,Scope / pending evidence
+24.006,LOCAL DEVELOPMENT ENVIRONMENT,"I already have experience with Python, Node.js, npm, Git, PostgreSQL, Docker, AWS CLI, Terraform and VS Code.",Scope / pending evidence
+24.007,LOCAL DEVELOPMENT ENVIRONMENT,Inspect installed versions before installing anything.,Scope / pending evidence
+24.008,LOCAL DEVELOPMENT ENVIRONMENT,Do not unnecessarily reinstall existing software.,Scope / pending evidence
+24.009,LOCAL DEVELOPMENT ENVIRONMENT,Use isolated virtual environments.,Scope / pending evidence
+24.010,LOCAL DEVELOPMENT ENVIRONMENT,Provide Windows PowerShell-compatible commands.,Scope / pending evidence
+24.011,LOCAL DEVELOPMENT ENVIRONMENT,"If your execution environment is a remote Linux sandbox, use its actual available paths and clearly distinguish remote execution from my Windows environment.",Scope / pending evidence
+24.012,LOCAL DEVELOPMENT ENVIRONMENT,Do not claim to have created files on my laptop unless you have actual access to it.,Scope / pending evidence
+25.001,PROPOSED PROJECT STRUCTURE,city-computers-ai/,Scope / pending evidence
+25.002,PROPOSED PROJECT STRUCTURE,This structure is a proposed starting point.,Scope / pending evidence
+25.003,PROPOSED PROJECT STRUCTURE,Follow actual framework conventions and avoid unnecessary abstraction.,Scope / pending evidence
+26.001,MANDATORY PROFESSIONAL CODE QUALITY,Strictly follow the attached AI-Assisted Code Quality: Professional Guidelines.,Scope / pending evidence
+26.002,MANDATORY PROFESSIONAL CODE QUALITY,The development workflow must be:,Scope / pending evidence
+26.003,MANDATORY PROFESSIONAL CODE QUALITY,Understand → Design → Generate → Review → Test → Deliver.,Scope / pending evidence
+26.004,MANDATORY PROFESSIONAL CODE QUALITY,For every feature:,Scope / pending evidence
+26.005,MANDATORY PROFESSIONAL CODE QUALITY,1. Understand the requirement.,Scope / pending evidence
+26.006,MANDATORY PROFESSIONAL CODE QUALITY,2. Inspect the existing project.,Scope / pending evidence
+26.007,MANDATORY PROFESSIONAL CODE QUALITY,3. Prepare an implementation plan.,Scope / pending evidence
+26.008,MANDATORY PROFESSIONAL CODE QUALITY,4. Implement one logical change at a time.,Scope / pending evidence
+26.009,MANDATORY PROFESSIONAL CODE QUALITY,5. Review every changed file and Git diff.,Scope / pending evidence
+26.010,MANDATORY PROFESSIONAL CODE QUALITY,6. Run the application.,Scope / pending evidence
+26.011,MANDATORY PROFESSIONAL CODE QUALITY,"7. Execute tests, linting and relevant quality checks.",Scope / pending evidence
+26.012,MANDATORY PROFESSIONAL CODE QUALITY,8. Commit reviewed work when authorized.,Scope / pending evidence
+26.013,MANDATORY PROFESSIONAL CODE QUALITY,"Before changing files, explain:",Scope / pending evidence
+26.014,MANDATORY PROFESSIONAL CODE QUALITY,Feature objective,Scope / pending evidence
+26.015,MANDATORY PROFESSIONAL CODE QUALITY,Existing implementation,Scope / pending evidence
+26.016,MANDATORY PROFESSIONAL CODE QUALITY,Files affected,Scope / pending evidence
+26.017,MANDATORY PROFESSIONAL CODE QUALITY,Data flow,Scope / pending evidence
+26.018,MANDATORY PROFESSIONAL CODE QUALITY,API changes,Scope / pending evidence
+26.019,MANDATORY PROFESSIONAL CODE QUALITY,Database changes,Scope / pending evidence
+26.020,MANDATORY PROFESSIONAL CODE QUALITY,Security risks,Scope / pending evidence
+26.021,MANDATORY PROFESSIONAL CODE QUALITY,Acceptance criteria,Scope / pending evidence
+26.022,MANDATORY PROFESSIONAL CODE QUALITY,Meaningful names.,Scope / pending evidence
+26.023,MANDATORY PROFESSIONAL CODE QUALITY,Focused functions.,Scope / pending evidence
+26.024,MANDATORY PROFESSIONAL CODE QUALITY,Clear responsibilities.,Scope / pending evidence
+26.025,MANDATORY PROFESSIONAL CODE QUALITY,Minimal duplication.,Scope / pending evidence
+26.026,MANDATORY PROFESSIONAL CODE QUALITY,Simple control flow.,Scope / pending evidence
+26.027,MANDATORY PROFESSIONAL CODE QUALITY,Reusable components where justified.,Scope / pending evidence
+26.028,MANDATORY PROFESSIONAL CODE QUALITY,Consistent formatting.,Scope / pending evidence
+26.029,MANDATORY PROFESSIONAL CODE QUALITY,Centralized configuration.,Scope / pending evidence
+26.030,MANDATORY PROFESSIONAL CODE QUALITY,No unnecessary dependencies.,Scope / pending evidence
+26.031,MANDATORY PROFESSIONAL CODE QUALITY,No unused code.,Scope / pending evidence
+26.032,MANDATORY PROFESSIONAL CODE QUALITY,Comments explaining non-obvious decisions.,Scope / pending evidence
+26.033,MANDATORY PROFESSIONAL CODE QUALITY,Do not place the entire application in one or two massive files.,Scope / pending evidence
+26.034,MANDATORY PROFESSIONAL CODE QUALITY,"Separate presentation, API handling, business rules and data access where appropriate.",Scope / pending evidence
+27.001,SECURITY AND DATA PROTECTION,Security is mandatory.,Scope / pending evidence
+27.002,SECURITY AND DATA PROTECTION,Implement:,Scope / pending evidence
+27.003,SECURITY AND DATA PROTECTION,Backend input validation,Scope / pending evidence
+27.004,SECURITY AND DATA PROTECTION,Secure authentication,Scope / pending evidence
+27.005,SECURITY AND DATA PROTECTION,Password hashing,Scope / pending evidence
+27.006,SECURITY AND DATA PROTECTION,Backend authorization,Scope / pending evidence
+27.007,SECURITY AND DATA PROTECTION,Parameterized database queries,Scope / pending evidence
+27.008,SECURITY AND DATA PROTECTION,ORM-based data access,Scope / pending evidence
+27.009,SECURITY AND DATA PROTECTION,XSS protection,Scope / pending evidence
+27.010,SECURITY AND DATA PROTECTION,CSRF protection where applicable,Scope / pending evidence
+27.011,SECURITY AND DATA PROTECTION,Secure cookie and token handling,Scope / pending evidence
+27.012,SECURITY AND DATA PROTECTION,Rate limiting,Scope / pending evidence
+27.013,SECURITY AND DATA PROTECTION,Safe file uploads,Scope / pending evidence
+27.014,SECURITY AND DATA PROTECTION,File type and size validation,Scope / pending evidence
+27.015,SECURITY AND DATA PROTECTION,HTTPS deployment,Scope / pending evidence
+27.016,SECURITY AND DATA PROTECTION,Least-privilege permissions,Scope / pending evidence
+27.017,SECURITY AND DATA PROTECTION,Safe error responses,Scope / pending evidence
+27.018,SECURITY AND DATA PROTECTION,Audit logging,Scope / pending evidence
+27.019,SECURITY AND DATA PROTECTION,Database transactions,Scope / pending evidence
+27.020,SECURITY AND DATA PROTECTION,External API timeouts,Scope / pending evidence
+27.021,SECURITY AND DATA PROTECTION,Appropriate retry handling,Scope / pending evidence
+27.022,SECURITY AND DATA PROTECTION,Secrets management,Scope / pending evidence
+27.023,SECURITY AND DATA PROTECTION,Never hardcode:,Scope / pending evidence
+27.024,SECURITY AND DATA PROTECTION,API keys,Scope / pending evidence
+27.025,SECURITY AND DATA PROTECTION,Telegram bot tokens,Scope / pending evidence
+27.026,SECURITY AND DATA PROTECTION,Gmail credentials,Scope / pending evidence
+27.027,SECURITY AND DATA PROTECTION,Database passwords,Scope / pending evidence
+27.028,SECURITY AND DATA PROTECTION,Google service account private keys,Scope / pending evidence
+27.029,SECURITY AND DATA PROTECTION,AWS credentials,Scope / pending evidence
+27.030,SECURITY AND DATA PROTECTION,Maintain a safe .env.example containing placeholders only.,Scope / pending evidence
+27.031,SECURITY AND DATA PROTECTION,"Keep real environment files, private keys, local databases and confidential business information out of Git.",Scope / pending evidence
+27.032,SECURITY AND DATA PROTECTION,"Do not log secrets, payment details or sensitive customer information.",Scope / pending evidence
+27.033,SECURITY AND DATA PROTECTION,Do not transmit confidential business data to external AI providers without appropriate authorization.,Scope / pending evidence
+27.034,SECURITY AND DATA PROTECTION,Treat previously exposed credentials as compromised and require replacement before reuse.,Scope / pending evidence
+28.001,DATABASE AND API QUALITY,Design relational data models for:,Scope / pending evidence
+28.002,DATABASE AND API QUALITY,Users,Scope / pending evidence
+28.003,DATABASE AND API QUALITY,Roles,Scope / pending evidence
+28.004,DATABASE AND API QUALITY,Customers,Scope / pending evidence
+28.005,DATABASE AND API QUALITY,Products,Scope / pending evidence
+28.006,DATABASE AND API QUALITY,Categories,Scope / pending evidence
+28.007,DATABASE AND API QUALITY,Brands,Scope / pending evidence
+28.008,DATABASE AND API QUALITY,Product images,Scope / pending evidence
+28.009,DATABASE AND API QUALITY,Product specifications,Scope / pending evidence
+28.010,DATABASE AND API QUALITY,Compatibility attributes,Scope / pending evidence
+28.011,DATABASE AND API QUALITY,Inventory,Scope / pending evidence
+28.012,DATABASE AND API QUALITY,Stock movements,Scope / pending evidence
+28.013,DATABASE AND API QUALITY,Carts,Scope / pending evidence
+28.014,DATABASE AND API QUALITY,Wishlist,Scope / pending evidence
+28.015,DATABASE AND API QUALITY,Orders,Scope / pending evidence
+28.016,DATABASE AND API QUALITY,Order items,Scope / pending evidence
+28.017,DATABASE AND API QUALITY,PC builds,Scope / pending evidence
+28.018,DATABASE AND API QUALITY,PC build components,Scope / pending evidence
+28.019,DATABASE AND API QUALITY,Quotations,Scope / pending evidence
+28.020,DATABASE AND API QUALITY,Corporate enquiries,Scope / pending evidence
+28.021,DATABASE AND API QUALITY,Service tickets,Scope / pending evidence
+28.022,DATABASE AND API QUALITY,Repair job cards,Scope / pending evidence
+28.023,DATABASE AND API QUALITY,Technician assignments,Scope / pending evidence
+28.024,DATABASE AND API QUALITY,Repair estimates,Scope / pending evidence
+28.025,DATABASE AND API QUALITY,Approval requests,Scope / pending evidence
+28.026,DATABASE AND API QUALITY,Notifications,Scope / pending evidence
+28.027,DATABASE AND API QUALITY,AI conversations,Scope / pending evidence
+28.028,DATABASE AND API QUALITY,Agent executions,Scope / pending evidence
+28.029,DATABASE AND API QUALITY,Audit events,Scope / pending evidence
+28.030,DATABASE AND API QUALITY,Store settings,Scope / pending evidence
+28.031,DATABASE AND API QUALITY,"Use appropriate primary keys, foreign keys, constraints and indexes.",Scope / pending evidence
+28.032,DATABASE AND API QUALITY,Track schema changes using migrations.,Scope / pending evidence
+28.033,DATABASE AND API QUALITY,Use database transactions for operations requiring atomic updates.,Scope / pending evidence
+28.034,DATABASE AND API QUALITY,Implement resource-based APIs with appropriate HTTP methods and status codes.,Scope / pending evidence
+28.035,DATABASE AND API QUALITY,"Document request schemas, response schemas, authentication, validation and error cases.",Scope / pending evidence
+28.036,DATABASE AND API QUALITY,"Implement pagination, filtering and sorting for large datasets.",Scope / pending evidence
+28.037,DATABASE AND API QUALITY,Do not expose internal database objects or unnecessary private fields directly.,Scope / pending evidence
+29.001,INTEGRATION REQUIREMENTS,Implement authorized owner notifications for:,Scope / pending evidence
+29.002,INTEGRATION REQUIREMENTS,New order requests,Scope / pending evidence
+29.003,INTEGRATION REQUIREMENTS,Pending approvals,Scope / pending evidence
+29.004,INTEGRATION REQUIREMENTS,Corporate enquiries,Scope / pending evidence
+29.005,INTEGRATION REQUIREMENTS,Repair requests,Scope / pending evidence
+29.006,INTEGRATION REQUIREMENTS,Low-stock alerts,Scope / pending evidence
+29.007,INTEGRATION REQUIREMENTS,Support approved notifications for:,Scope / pending evidence
+29.008,INTEGRATION REQUIREMENTS,Quotations,Scope / pending evidence
+29.009,INTEGRATION REQUIREMENTS,Order requests,Scope / pending evidence
+29.010,INTEGRATION REQUIREMENTS,Repair estimates,Scope / pending evidence
+29.011,INTEGRATION REQUIREMENTS,Service updates,Scope / pending evidence
+29.012,INTEGRATION REQUIREMENTS,Service completion,Scope / pending evidence
+29.013,INTEGRATION REQUIREMENTS,Support:,Scope / pending evidence
+29.014,INTEGRATION REQUIREMENTS,Catalogue import,Scope / pending evidence
+29.015,INTEGRATION REQUIREMENTS,Inventory export,Scope / pending evidence
+29.016,INTEGRATION REQUIREMENTS,Sales export,Scope / pending evidence
+29.017,INTEGRATION REQUIREMENTS,Service report export,Scope / pending evidence
+29.018,INTEGRATION REQUIREMENTS,PostgreSQL must remain the authoritative transactional database.,Scope / pending evidence
+29.019,INTEGRATION REQUIREMENTS,Implement:,Scope / pending evidence
+29.020,INTEGRATION REQUIREMENTS,Business contact links,Scope / pending evidence
+29.021,INTEGRATION REQUIREMENTS,Product sharing,Scope / pending evidence
+29.022,INTEGRATION REQUIREMENTS,PC build sharing,Scope / pending evidence
+29.023,INTEGRATION REQUIREMENTS,Quotation sharing,Scope / pending evidence
+29.024,INTEGRATION REQUIREMENTS,Repair enquiries,Scope / pending evidence
+29.025,INTEGRATION REQUIREMENTS,Actual automated WhatsApp messaging requires authorized WhatsApp Business integration.,Scope / pending evidence
+29.026,INTEGRATION REQUIREMENTS,Use explicit simulation adapters when credentials are unavailable.,Scope / pending evidence
+29.027,INTEGRATION REQUIREMENTS,Do not silently pretend simulated integrations are live.,Scope / pending evidence
+30.001,TESTING AND QUALITY ASSURANCE,Implement comprehensive automated testing.,Scope / pending evidence
+30.002,TESTING AND QUALITY ASSURANCE,Test:,Scope / pending evidence
+30.003,TESTING AND QUALITY ASSURANCE,Pricing calculations,Scope / pending evidence
+30.004,TESTING AND QUALITY ASSURANCE,Discounts,Scope / pending evidence
+30.005,TESTING AND QUALITY ASSURANCE,Stock validation,Scope / pending evidence
+30.006,TESTING AND QUALITY ASSURANCE,Compatibility rules,Scope / pending evidence
+30.007,TESTING AND QUALITY ASSURANCE,Power estimates,Scope / pending evidence
+30.008,TESTING AND QUALITY ASSURANCE,Quotation calculations,Scope / pending evidence
+30.009,TESTING AND QUALITY ASSURANCE,Repair status transitions,Scope / pending evidence
+30.010,TESTING AND QUALITY ASSURANCE,Agent routing,Scope / pending evidence
+30.011,TESTING AND QUALITY ASSURANCE,Approval rules,Scope / pending evidence
+30.012,TESTING AND QUALITY ASSURANCE,Test:,Scope / pending evidence
+30.013,TESTING AND QUALITY ASSURANCE,Database operations,Scope / pending evidence
+30.014,TESTING AND QUALITY ASSURANCE,API persistence,Scope / pending evidence
+30.015,TESTING AND QUALITY ASSURANCE,Authentication,Scope / pending evidence
+30.016,TESTING AND QUALITY ASSURANCE,Authorization,Scope / pending evidence
+30.017,TESTING AND QUALITY ASSURANCE,Cart workflows,Scope / pending evidence
+30.018,TESTING AND QUALITY ASSURANCE,PC build persistence,Scope / pending evidence
+30.019,TESTING AND QUALITY ASSURANCE,Order requests,Scope / pending evidence
+30.020,TESTING AND QUALITY ASSURANCE,Repair tickets,Scope / pending evidence
+30.021,TESTING AND QUALITY ASSURANCE,Quotation generation,Scope / pending evidence
+30.022,TESTING AND QUALITY ASSURANCE,Notification adapters,Scope / pending evidence
+30.023,TESTING AND QUALITY ASSURANCE,Test actual customer and owner journeys using browser automation.,Scope / pending evidence
+30.024,TESTING AND QUALITY ASSURANCE,Include:,Scope / pending evidence
+30.025,TESTING AND QUALITY ASSURANCE,Product search,Scope / pending evidence
+30.026,TESTING AND QUALITY ASSURANCE,Filtering,Scope / pending evidence
+30.027,TESTING AND QUALITY ASSURANCE,Product details,Scope / pending evidence
+30.028,TESTING AND QUALITY ASSURANCE,Wishlist,Scope / pending evidence
+30.029,TESTING AND QUALITY ASSURANCE,Comparison,Scope / pending evidence
+30.030,TESTING AND QUALITY ASSURANCE,Cart,Scope / pending evidence
+30.031,TESTING AND QUALITY ASSURANCE,Checkout simulation,Scope / pending evidence
+30.032,TESTING AND QUALITY ASSURANCE,All 15 PC component categories,Scope / pending evidence
+30.033,TESTING AND QUALITY ASSURANCE,Build replacement,Scope / pending evidence
+30.034,TESTING AND QUALITY ASSURANCE,Compatibility warnings,Scope / pending evidence
+30.035,TESTING AND QUALITY ASSURANCE,Saved builds,Scope / pending evidence
+30.036,TESTING AND QUALITY ASSURANCE,PDF export,Scope / pending evidence
+30.037,TESTING AND QUALITY ASSURANCE,AI-assisted configuration,Scope / pending evidence
+30.038,TESTING AND QUALITY ASSURANCE,Repair request,Scope / pending evidence
+30.039,TESTING AND QUALITY ASSURANCE,Repair tracking,Scope / pending evidence
+30.040,TESTING AND QUALITY ASSURANCE,Corporate enquiry,Scope / pending evidence
+30.041,TESTING AND QUALITY ASSURANCE,Owner approval,Scope / pending evidence
+30.042,TESTING AND QUALITY ASSURANCE,Every feature must test:,Scope / pending evidence
+30.043,TESTING AND QUALITY ASSURANCE,Missing fields,Scope / pending evidence
+30.044,TESTING AND QUALITY ASSURANCE,Invalid input,Scope / pending evidence
+30.045,TESTING AND QUALITY ASSURANCE,Incorrect types,Scope / pending evidence
+30.046,TESTING AND QUALITY ASSURANCE,Missing records,Scope / pending evidence
+30.047,TESTING AND QUALITY ASSURANCE,Unauthorized users,Scope / pending evidence
+30.048,TESTING AND QUALITY ASSURANCE,Insufficient permissions,Scope / pending evidence
+30.049,TESTING AND QUALITY ASSURANCE,Database failure,Scope / pending evidence
+30.050,TESTING AND QUALITY ASSURANCE,External API failure,Scope / pending evidence
+30.051,TESTING AND QUALITY ASSURANCE,Duplicate requests,Scope / pending evidence
+30.052,TESTING AND QUALITY ASSURANCE,Out-of-stock products,Scope / pending evidence
+30.053,TESTING AND QUALITY ASSURANCE,Missing specifications,Scope / pending evidence
+30.054,TESTING AND QUALITY ASSURANCE,Invalid hardware combinations,Scope / pending evidence
+30.055,TESTING AND QUALITY ASSURANCE,Persistence after refresh,Scope / pending evidence
+30.056,TESTING AND QUALITY ASSURANCE,Do not write meaningless tests that always return success.,Scope / pending evidence
+30.057,TESTING AND QUALITY ASSURANCE,"Record actual test results, including failures and skipped tests.",Scope / pending evidence
+30.058,TESTING AND QUALITY ASSURANCE,Never claim all tests passed if they were not executed.,Scope / pending evidence
+31.001,VISUAL VERIFICATION,Use available browser tools to inspect actual rendered pages.,Scope / pending evidence
+31.002,VISUAL VERIFICATION,"Capture screenshots at representative desktop, tablet and mobile viewport sizes.",Scope / pending evidence
+31.003,VISUAL VERIFICATION,Compare the implementation with the MDComputers reference and uploaded screen recording.,Scope / pending evidence
+31.004,VISUAL VERIFICATION,Inspect:,Scope / pending evidence
+31.005,VISUAL VERIFICATION,Header alignment,Scope / pending evidence
+31.006,VISUAL VERIFICATION,Search bar,Scope / pending evidence
+31.007,VISUAL VERIFICATION,Navigation,Scope / pending evidence
+31.008,VISUAL VERIFICATION,Typography,Scope / pending evidence
+31.009,VISUAL VERIFICATION,Colour palette,Scope / pending evidence
+31.010,VISUAL VERIFICATION,Product cards,Scope / pending evidence
+31.011,VISUAL VERIFICATION,Image aspect ratios,Scope / pending evidence
+31.012,VISUAL VERIFICATION,Grid density,Scope / pending evidence
+31.013,VISUAL VERIFICATION,Product details,Scope / pending evidence
+31.014,VISUAL VERIFICATION,Mega menus,Scope / pending evidence
+31.015,VISUAL VERIFICATION,Component selection windows,Scope / pending evidence
+31.016,VISUAL VERIFICATION,PC builder summary,Scope / pending evidence
+31.017,VISUAL VERIFICATION,AI assistant,Scope / pending evidence
+31.018,VISUAL VERIFICATION,Responsive behaviour,Scope / pending evidence
+31.019,VISUAL VERIFICATION,Footer,Scope / pending evidence
+31.020,VISUAL VERIFICATION,Loading states,Scope / pending evidence
+31.021,VISUAL VERIFICATION,Error states,Scope / pending evidence
+31.022,VISUAL VERIFICATION,Identify visual discrepancies and correct them.,Scope / pending evidence
+31.023,VISUAL VERIFICATION,Maintain a visual comparison report.,Scope / pending evidence
+31.024,VISUAL VERIFICATION,Do not claim pixel-perfect parity without sufficient visual evidence.,Scope / pending evidence
+32.001,AWS DEPLOYMENT,Prepare a practical AWS deployment architecture.,Scope / pending evidence
+32.002,AWS DEPLOYMENT,Evaluate:,Scope / pending evidence
+32.003,AWS DEPLOYMENT,AWS Amplify Hosting for the frontend,Scope / pending evidence
+32.004,AWS DEPLOYMENT,ECS or EC2 for the FastAPI backend,Scope / pending evidence
+32.005,AWS DEPLOYMENT,Amazon RDS PostgreSQL,Scope / pending evidence
+32.006,AWS DEPLOYMENT,Amazon S3 for authorized product assets,Scope / pending evidence
+32.007,AWS DEPLOYMENT,Amazon CloudFront where appropriate,Scope / pending evidence
+32.008,AWS DEPLOYMENT,AWS Secrets Manager or Parameter Store,Scope / pending evidence
+32.009,AWS DEPLOYMENT,CloudWatch monitoring,Scope / pending evidence
+32.010,AWS DEPLOYMENT,IAM least-privilege access,Scope / pending evidence
+32.011,AWS DEPLOYMENT,Start with local development.,Scope / pending evidence
+32.012,AWS DEPLOYMENT,Prepare deployment configuration and cost estimates before creating paid resources.,Scope / pending evidence
+32.013,AWS DEPLOYMENT,Do not provision chargeable AWS infrastructure without my explicit approval.,Scope / pending evidence
+32.014,AWS DEPLOYMENT,Use budget-conscious infrastructure appropriate for an initial small-business pilot.,Scope / pending evidence
+32.015,AWS DEPLOYMENT,Implement database backup and recovery procedures.,Scope / pending evidence
+32.016,AWS DEPLOYMENT,Provide environment-specific configuration.,Scope / pending evidence
+33.001,DEVELOPMENT PHASES,Read all attached references.,Scope / pending evidence
+33.002,DEVELOPMENT PHASES,Inspect MDComputers.,Scope / pending evidence
+33.003,DEVELOPMENT PHASES,Analyze the screen recording.,Scope / pending evidence
+33.004,DEVELOPMENT PHASES,Research City Computers.,Scope / pending evidence
+33.005,DEVELOPMENT PHASES,Inspect the supplied showroom photographs.,Scope / pending evidence
+33.006,DEVELOPMENT PHASES,Prepare business research documentation.,Scope / pending evidence
+33.007,DEVELOPMENT PHASES,Prepare page inventory.,Scope / pending evidence
+33.008,DEVELOPMENT PHASES,Prepare product image inventory.,Scope / pending evidence
+33.009,DEVELOPMENT PHASES,Prepare asset permission manifest.,Scope / pending evidence
+33.010,DEVELOPMENT PHASES,Identify unknown requirements.,Scope / pending evidence
+33.011,DEVELOPMENT PHASES,Inspect the development environment.,Scope / pending evidence
+33.012,DEVELOPMENT PHASES,Define system architecture.,Scope / pending evidence
+33.013,DEVELOPMENT PHASES,Define database schema.,Scope / pending evidence
+33.014,DEVELOPMENT PHASES,Define API contracts.,Scope / pending evidence
+33.015,DEVELOPMENT PHASES,Define agent responsibilities.,Scope / pending evidence
+33.016,DEVELOPMENT PHASES,Initialize project structure.,Scope / pending evidence
+33.017,DEVELOPMENT PHASES,Configure Git.,Scope / pending evidence
+33.018,DEVELOPMENT PHASES,Configure development environment.,Scope / pending evidence
+33.019,DEVELOPMENT PHASES,Establish testing infrastructure.,Scope / pending evidence
+33.020,DEVELOPMENT PHASES,Implement visual design tokens.,Scope / pending evidence
+33.021,DEVELOPMENT PHASES,Build header and navigation.,Scope / pending evidence
+33.022,DEVELOPMENT PHASES,Build homepage.,Scope / pending evidence
+33.023,DEVELOPMENT PHASES,Implement product cards.,Scope / pending evidence
+33.024,DEVELOPMENT PHASES,Implement responsive layouts.,Scope / pending evidence
+33.025,DEVELOPMENT PHASES,Integrate approved images.,Scope / pending evidence
+33.026,DEVELOPMENT PHASES,Verify against the reference.,Scope / pending evidence
+33.027,DEVELOPMENT PHASES,Implement product database.,Scope / pending evidence
+33.028,DEVELOPMENT PHASES,Implement product import.,Scope / pending evidence
+33.029,DEVELOPMENT PHASES,Add verified product specifications.,Scope / pending evidence
+33.030,DEVELOPMENT PHASES,Implement search.,Scope / pending evidence
+33.031,DEVELOPMENT PHASES,Implement filters.,Scope / pending evidence
+33.032,DEVELOPMENT PHASES,Implement product details.,Scope / pending evidence
+33.033,DEVELOPMENT PHASES,Implement comparison and wishlist.,Scope / pending evidence
+33.034,DEVELOPMENT PHASES,Implement all 15 component categories.,Scope / pending evidence
+33.035,DEVELOPMENT PHASES,Implement selection interfaces.,Scope / pending evidence
+33.036,DEVELOPMENT PHASES,Implement compatibility engine.,Scope / pending evidence
+33.037,DEVELOPMENT PHASES,Implement build summary.,Scope / pending evidence
+33.038,DEVELOPMENT PHASES,Implement saved configurations.,Scope / pending evidence
+33.039,DEVELOPMENT PHASES,Implement quotation export.,Scope / pending evidence
+33.040,DEVELOPMENT PHASES,Implement cart integration.,Scope / pending evidence
+33.041,DEVELOPMENT PHASES,Implement cart.,Scope / pending evidence
+33.042,DEVELOPMENT PHASES,Implement customer accounts.,Scope / pending evidence
+33.043,DEVELOPMENT PHASES,Implement demonstration checkout.,Scope / pending evidence
+33.044,DEVELOPMENT PHASES,Implement order requests.,Scope / pending evidence
+33.045,DEVELOPMENT PHASES,Implement owner approval.,Scope / pending evidence
+33.046,DEVELOPMENT PHASES,Implement order tracking.,Scope / pending evidence
+33.047,DEVELOPMENT PHASES,Implement supervisor.,Scope / pending evidence
+33.048,DEVELOPMENT PHASES,Implement specialist agents incrementally.,Scope / pending evidence
+33.049,DEVELOPMENT PHASES,Implement authorized tools.,Scope / pending evidence
+33.050,DEVELOPMENT PHASES,Implement conversation state.,Scope / pending evidence
+33.051,DEVELOPMENT PHASES,Implement retrieval.,Scope / pending evidence
+33.052,DEVELOPMENT PHASES,Implement AI assistant.,Scope / pending evidence
+33.053,DEVELOPMENT PHASES,Implement AI PC configuration.,Scope / pending evidence
+33.054,DEVELOPMENT PHASES,Implement service requests.,Scope / pending evidence
+33.055,DEVELOPMENT PHASES,Implement appointments.,Scope / pending evidence
+33.056,DEVELOPMENT PHASES,Implement job cards.,Scope / pending evidence
+33.057,DEVELOPMENT PHASES,Implement technician dashboard.,Scope / pending evidence
+33.058,DEVELOPMENT PHASES,Implement estimates.,Scope / pending evidence
+33.059,DEVELOPMENT PHASES,Implement customer approval.,Scope / pending evidence
+33.060,DEVELOPMENT PHASES,Implement repair tracking.,Scope / pending evidence
+33.061,DEVELOPMENT PHASES,Implement B2B enquiries.,Scope / pending evidence
+33.062,DEVELOPMENT PHASES,Implement bulk quotations.,Scope / pending evidence
+33.063,DEVELOPMENT PHASES,Implement quotation revisions.,Scope / pending evidence
+33.064,DEVELOPMENT PHASES,Implement financing enquiries.,Scope / pending evidence
+33.065,DEVELOPMENT PHASES,Implement owner approval.,Scope / pending evidence
+33.066,DEVELOPMENT PHASES,Implement owner dashboard.,Scope / pending evidence
+33.067,DEVELOPMENT PHASES,Implement inventory management.,Scope / pending evidence
+33.068,DEVELOPMENT PHASES,Implement analytics.,Scope / pending evidence
+33.069,DEVELOPMENT PHASES,Implement audit logs.,Scope / pending evidence
+33.070,DEVELOPMENT PHASES,Implement marketing management.,Scope / pending evidence
+33.071,DEVELOPMENT PHASES,Implement notification integrations.,Scope / pending evidence
+33.072,DEVELOPMENT PHASES,Run automated tests.,Scope / pending evidence
+33.073,DEVELOPMENT PHASES,Run browser tests.,Scope / pending evidence
+33.074,DEVELOPMENT PHASES,Review security.,Scope / pending evidence
+33.075,DEVELOPMENT PHASES,Review performance.,Scope / pending evidence
+33.076,DEVELOPMENT PHASES,Review accessibility.,Scope / pending evidence
+33.077,DEVELOPMENT PHASES,Inspect Git changes.,Scope / pending evidence
+33.078,DEVELOPMENT PHASES,Resolve defects.,Scope / pending evidence
+33.079,DEVELOPMENT PHASES,Prepare Docker configuration.,Scope / pending evidence
+33.080,DEVELOPMENT PHASES,Prepare AWS deployment files.,Scope / pending evidence
+33.081,DEVELOPMENT PHASES,Prepare CI/CD.,Scope / pending evidence
+33.082,DEVELOPMENT PHASES,Prepare backup strategy.,Scope / pending evidence
+33.083,DEVELOPMENT PHASES,Prepare cost estimates.,Scope / pending evidence
+33.084,DEVELOPMENT PHASES,Document deployment steps.,Scope / pending evidence
+33.085,DEVELOPMENT PHASES,Prepare realistic sample data.,Scope / pending evidence
+33.086,DEVELOPMENT PHASES,Prepare customer demonstration scenarios.,Scope / pending evidence
+33.087,DEVELOPMENT PHASES,Prepare owner demonstration scenarios.,Scope / pending evidence
+33.088,DEVELOPMENT PHASES,Prepare a professional business presentation.,Scope / pending evidence
+33.089,DEVELOPMENT PHASES,Prepare pilot implementation proposal.,Scope / pending evidence
+33.090,DEVELOPMENT PHASES,Document limitations and future requirements.,Scope / pending evidence
+33.091,DEVELOPMENT PHASES,Complete each phase incrementally.,Scope / pending evidence
+33.092,DEVELOPMENT PHASES,Do not mark a phase complete until its acceptance criteria have been verified.,Scope / pending evidence
+34.001,COMMERCIAL DEMONSTRATION SCENARIOS,Prepare working demonstrations for:,Scope / pending evidence
+34.002,COMMERCIAL DEMONSTRATION SCENARIOS,"A student requests a laptop under ₹60,000 for programming and B.Tech studies.",Scope / pending evidence
+34.003,COMMERCIAL DEMONSTRATION SCENARIOS,"The AI retrieves relevant products, compares specifications and helps create an order request.",Scope / pending evidence
+34.004,COMMERCIAL DEMONSTRATION SCENARIOS,A gamer selects components from all relevant categories using the advanced PC builder.,Scope / pending evidence
+34.005,COMMERCIAL DEMONSTRATION SCENARIOS,The system validates compatibility and generates a quotation.,Scope / pending evidence
+34.006,COMMERCIAL DEMONSTRATION SCENARIOS,An AI/ML student requests a workstation within a specified budget.,Scope / pending evidence
+34.007,COMMERCIAL DEMONSTRATION SCENARIOS,"The PC Builder Agent selects available components, validates compatibility and populates the visual builder after confirmation.",Scope / pending evidence
+34.008,COMMERCIAL DEMONSTRATION SCENARIOS,A customer reports overheating.,Scope / pending evidence
+34.009,COMMERCIAL DEMONSTRATION SCENARIOS,"The AI creates a preliminary assessment, service request and tracking ID.",Scope / pending evidence
+34.010,COMMERCIAL DEMONSTRATION SCENARIOS,A technician records findings and prepares a repair estimate.,Scope / pending evidence
+34.011,COMMERCIAL DEMONSTRATION SCENARIOS,"A college requests 50 desktop computers, networking equipment and UPS backup.",Scope / pending evidence
+34.012,COMMERCIAL DEMONSTRATION SCENARIOS,The system prepares an itemized quotation and submits it for owner approval.,Scope / pending evidence
+34.013,COMMERCIAL DEMONSTRATION SCENARIOS,A customer requests surveillance installation and office power backup.,Scope / pending evidence
+34.014,COMMERCIAL DEMONSTRATION SCENARIOS,The system collects requirements and routes the enquiry to authorized staff.,Scope / pending evidence
+34.015,COMMERCIAL DEMONSTRATION SCENARIOS,"The owner reviews pending quotations, order requests and proposed discounts.",Scope / pending evidence
+34.016,COMMERCIAL DEMONSTRATION SCENARIOS,Approved actions execute once and create audit records.,Scope / pending evidence
+34.017,COMMERCIAL DEMONSTRATION SCENARIOS,"The owner reviews sales, inventory, service workload and customer enquiries using clearly labelled demonstration data.",Scope / pending evidence
+35.001,DEFINITION OF DONE,A feature is not complete merely because code has been generated.,Scope / pending evidence
+35.002,DEFINITION OF DONE,"Before marking any feature complete, verify:",Scope / pending evidence
+35.003,DEFINITION OF DONE,The requirement is understood.,Scope / pending evidence
+35.004,DEFINITION OF DONE,Existing project conventions were inspected.,Scope / pending evidence
+35.005,DEFINITION OF DONE,Important design decisions are documented.,Scope / pending evidence
+35.006,DEFINITION OF DONE,Code is readable and organized.,Scope / pending evidence
+35.007,DEFINITION OF DONE,Valid input works.,Scope / pending evidence
+35.008,DEFINITION OF DONE,Invalid input is handled.,Scope / pending evidence
+35.009,DEFINITION OF DONE,Expected failures are handled.,Scope / pending evidence
+35.010,DEFINITION OF DONE,Authentication is implemented where necessary.,Scope / pending evidence
+35.011,DEFINITION OF DONE,Authorization is verified.,Scope / pending evidence
+35.012,DEFINITION OF DONE,No secrets are exposed.,Scope / pending evidence
+35.013,DEFINITION OF DONE,Tests cover success and failure cases.,Scope / pending evidence
+35.014,DEFINITION OF DONE,The application starts successfully.,Scope / pending evidence
+35.015,DEFINITION OF DONE,Relevant workflows function end to end.,Scope / pending evidence
+35.016,DEFINITION OF DONE,Formatting checks pass.,Scope / pending evidence
+35.017,DEFINITION OF DONE,Linting checks pass.,Scope / pending evidence
+35.018,DEFINITION OF DONE,Relevant automated tests pass.,Scope / pending evidence
+35.019,DEFINITION OF DONE,Git diff has been reviewed.,Scope / pending evidence
+35.020,DEFINITION OF DONE,Unrelated changes are removed.,Scope / pending evidence
+35.021,DEFINITION OF DONE,Dependencies are justified.,Scope / pending evidence
+35.022,DEFINITION OF DONE,Documentation is updated.,Scope / pending evidence
+35.023,DEFINITION OF DONE,Known limitations are recorded.,Scope / pending evidence
+35.024,DEFINITION OF DONE,I can demonstrate and explain the feature.,Scope / pending evidence
+35.025,DEFINITION OF DONE,"If a criterion cannot be verified, mark it as pending rather than complete.",Scope / pending evidence
+36.001,REQUIRED DEVELOPMENT REPORTING,"After every major implementation step, report:",Scope / pending evidence
+36.002,REQUIRED DEVELOPMENT REPORTING,1. Feature implemented.,Scope / pending evidence
+36.003,REQUIRED DEVELOPMENT REPORTING,2. Files created.,Scope / pending evidence
+36.004,REQUIRED DEVELOPMENT REPORTING,3. Files modified.,Scope / pending evidence
+36.005,REQUIRED DEVELOPMENT REPORTING,4. Important design decisions.,Scope / pending evidence
+36.006,REQUIRED DEVELOPMENT REPORTING,5. Database changes.,Scope / pending evidence
+36.007,REQUIRED DEVELOPMENT REPORTING,6. Commands actually executed.,Scope / pending evidence
+36.008,REQUIRED DEVELOPMENT REPORTING,7. Test results.,Scope / pending evidence
+36.009,REQUIRED DEVELOPMENT REPORTING,8. Security considerations.,Scope / pending evidence
+36.010,REQUIRED DEVELOPMENT REPORTING,9. Visual verification results where relevant.,Scope / pending evidence
+36.011,REQUIRED DEVELOPMENT REPORTING,10. Remaining defects.,Scope / pending evidence
+36.012,REQUIRED DEVELOPMENT REPORTING,11. Known limitations.,Scope / pending evidence
+36.013,REQUIRED DEVELOPMENT REPORTING,12. Next implementation step.,Scope / pending evidence
+36.014,REQUIRED DEVELOPMENT REPORTING,"Explain important code in beginner-friendly language so I can understand, modify and present the project independently.",Scope / pending evidence
+36.015,REQUIRED DEVELOPMENT REPORTING,Do not repeatedly rewrite unrelated working code.,Scope / pending evidence
+36.016,REQUIRED DEVELOPMENT REPORTING,Do not hide errors or incomplete functionality.,Scope / pending evidence
+37.001,FINAL DELIVERABLES,Deliver:,Scope / pending evidence
+37.002,FINAL DELIVERABLES,Complete frontend source code,Scope / pending evidence
+37.003,FINAL DELIVERABLES,Complete backend source code,Scope / pending evidence
+37.004,FINAL DELIVERABLES,LangGraph agent implementation,Scope / pending evidence
+37.005,FINAL DELIVERABLES,Hardware compatibility engine,Scope / pending evidence
+37.006,FINAL DELIVERABLES,Database models,Scope / pending evidence
+37.007,FINAL DELIVERABLES,Database migrations,Scope / pending evidence
+37.008,FINAL DELIVERABLES,Catalogue import tools,Scope / pending evidence
+37.009,FINAL DELIVERABLES,Verified or explicitly labelled sample product data,Scope / pending evidence
+37.010,FINAL DELIVERABLES,Authorized image assets,Scope / pending evidence
+37.011,FINAL DELIVERABLES,Asset manifest,Scope / pending evidence
+37.012,FINAL DELIVERABLES,Business research report,Scope / pending evidence
+37.013,FINAL DELIVERABLES,Reference website analysis,Scope / pending evidence
+37.014,FINAL DELIVERABLES,Architecture documentation,Scope / pending evidence
+37.015,FINAL DELIVERABLES,API documentation,Scope / pending evidence
+37.016,FINAL DELIVERABLES,Security review,Scope / pending evidence
+37.017,FINAL DELIVERABLES,Automated tests,Scope / pending evidence
+37.018,FINAL DELIVERABLES,Actual test execution report,Scope / pending evidence
+37.019,FINAL DELIVERABLES,Docker configuration,Scope / pending evidence
+37.020,FINAL DELIVERABLES,AWS deployment configuration,Scope / pending evidence
+37.021,FINAL DELIVERABLES,CI/CD configuration,Scope / pending evidence
+37.022,FINAL DELIVERABLES,Safe environment template,Scope / pending evidence
+37.023,FINAL DELIVERABLES,Professional README,Scope / pending evidence
+37.024,FINAL DELIVERABLES,Windows PowerShell setup commands,Scope / pending evidence
+37.025,FINAL DELIVERABLES,Local execution instructions,Scope / pending evidence
+37.026,FINAL DELIVERABLES,Deployment instructions,Scope / pending evidence
+37.027,FINAL DELIVERABLES,Demonstration screenshots,Scope / pending evidence
+37.028,FINAL DELIVERABLES,Commercial demonstration guide,Scope / pending evidence
+37.029,FINAL DELIVERABLES,Known limitations report,Scope / pending evidence
+37.030,FINAL DELIVERABLES,Future implementation roadmap,Scope / pending evidence
+37.031,FINAL DELIVERABLES,Complete downloadable project archive where supported,Scope / pending evidence
+37.032,FINAL DELIVERABLES,"The final product must be coherent, maintainable and suitable for a professional business demonstration.",Scope / pending evidence
+38.001,NON-NEGOTIABLE RESTRICTIONS,Do not:,Scope / pending evidence
+38.002,NON-NEGOTIABLE RESTRICTIONS,Deliver only a plan.,Scope / pending evidence
+38.003,NON-NEGOTIABLE RESTRICTIONS,Create a static website instead of a working application.,Scope / pending evidence
+38.004,NON-NEGOTIABLE RESTRICTIONS,Use dead buttons.,Scope / pending evidence
+38.005,NON-NEGOTIABLE RESTRICTIONS,Create empty feature pages.,Scope / pending evidence
+38.006,NON-NEGOTIABLE RESTRICTIONS,Present mock APIs as live integrations.,Scope / pending evidence
+38.007,NON-NEGOTIABLE RESTRICTIONS,Fabricate product specifications.,Scope / pending evidence
+38.008,NON-NEGOTIABLE RESTRICTIONS,Fabricate stock availability.,Scope / pending evidence
+38.009,NON-NEGOTIABLE RESTRICTIONS,Invent business revenue.,Scope / pending evidence
+38.010,NON-NEGOTIABLE RESTRICTIONS,Invent customer reviews.,Scope / pending evidence
+38.011,NON-NEGOTIABLE RESTRICTIONS,Invent financing offers.,Scope / pending evidence
+38.012,NON-NEGOTIABLE RESTRICTIONS,Use unrelated showroom photographs.,Scope / pending evidence
+38.013,NON-NEGOTIABLE RESTRICTIONS,Present generated images as actual City Computers photographs.,Scope / pending evidence
+38.014,NON-NEGOTIABLE RESTRICTIONS,Use copyrighted assets without appropriate permission.,Scope / pending evidence
+38.015,NON-NEGOTIABLE RESTRICTIONS,Copy competitor source code.,Scope / pending evidence
+38.016,NON-NEGOTIABLE RESTRICTIONS,Expose credentials.,Scope / pending evidence
+38.017,NON-NEGOTIABLE RESTRICTIONS,Bypass human approval.,Scope / pending evidence
+38.018,NON-NEGOTIABLE RESTRICTIONS,Ignore hardware compatibility.,Scope / pending evidence
+38.019,NON-NEGOTIABLE RESTRICTIONS,Install unnecessary dependencies.,Scope / pending evidence
+38.020,NON-NEGOTIABLE RESTRICTIONS,Modify unrelated projects.,Scope / pending evidence
+38.021,NON-NEGOTIABLE RESTRICTIONS,Delete existing user files.,Scope / pending evidence
+38.022,NON-NEGOTIABLE RESTRICTIONS,Provision paid cloud resources without approval.,Scope / pending evidence
+38.023,NON-NEGOTIABLE RESTRICTIONS,Claim tests passed without executing them.,Scope / pending evidence
+38.024,NON-NEGOTIABLE RESTRICTIONS,Claim official business authorization that has not been obtained.,Scope / pending evidence
+39.001,FIRST EXECUTION INSTRUCTION,Begin with Phase 0.,Scope / pending evidence
+39.002,FIRST EXECUTION INSTRUCTION,Read the attached engineering guidelines and inspect every accessible reference.,Scope / pending evidence
+39.003,FIRST EXECUTION INSTRUCTION,Produce:,Scope / pending evidence
+39.004,FIRST EXECUTION INSTRUCTION,1. City Computers business research report.,Scope / pending evidence
+39.005,FIRST EXECUTION INSTRUCTION,2. MDComputers page-by-page UI/UX analysis.,Scope / pending evidence
+39.006,FIRST EXECUTION INSTRUCTION,3. Screen recording visual analysis.,Scope / pending evidence
+39.007,FIRST EXECUTION INSTRUCTION,4. Real City Computers showroom photograph inventory.,Scope / pending evidence
+39.008,FIRST EXECUTION INSTRUCTION,5. Hardware product image inventory.,Scope / pending evidence
+39.009,FIRST EXECUTION INSTRUCTION,6. Advanced PC builder functionality audit.,Scope / pending evidence
+39.010,FIRST EXECUTION INSTRUCTION,7. Complete feature traceability matrix.,Scope / pending evidence
+39.011,FIRST EXECUTION INSTRUCTION,8. Proposed system architecture.,Scope / pending evidence
+39.012,FIRST EXECUTION INSTRUCTION,9. Development environment inspection.,Scope / pending evidence
+39.013,FIRST EXECUTION INSTRUCTION,10. Initial implementation plan.,Scope / pending evidence
+39.014,FIRST EXECUTION INSTRUCTION,"11. List of assumptions, blockers and required permissions.",Scope / pending evidence
+39.015,FIRST EXECUTION INSTRUCTION,Identify which observations are verified and which are proposed.,Scope / pending evidence
+39.016,FIRST EXECUTION INSTRUCTION,Do not invent unavailable information.,Scope / pending evidence
+39.017,FIRST EXECUTION INSTRUCTION,"After completing the initial research and presenting the implementation plan, proceed with actual development in controlled, reviewable increments using available tools.",Scope / pending evidence
+39.018,FIRST EXECUTION INSTRUCTION,"Pause for my approval when encountering consequential architectural decisions, external communications, paid services, restricted assets or destructive operations.",Scope / pending evidence
+39.019,FIRST EXECUTION INSTRUCTION,Do not stop after delivering research or architecture documents.,Scope / pending evidence
+39.020,FIRST EXECUTION INSTRUCTION,The ultimate objective is to deliver the complete working City Computers AI platform.,Scope / pending evidence
+39.021,FIRST EXECUTION INSTRUCTION,Generate with AI. Review with care. Deliver with ownership.,Scope / pending evidence
